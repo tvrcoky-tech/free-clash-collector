@@ -3,55 +3,83 @@ mode: rule
 log-level: info
 ipv6: false
 proxies:
-- name: 🇺🇸US | 46ms | 美国 252
-  type: vmess
-  network: tcp
-  server: 84.17.41.2
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  udp: true
-  alterId: 0
-  cipher: auto
-- name: 🇺🇸US | 117ms | 美国 398
-  type: vmess
-  network: tcp
-  server: 23.150.152.65
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-- name: 🇺🇸US | 121ms | 美国 540
+- name: '🇺🇸US | 58ms | Channel : @Daily_Configs'
   type: vless
-  network: ws
-  server: 104.20.0.89
-  port: 2053
-  uuid: 5f4e9bd0-4c9a-416b-92c3-ca43174728de
-  servername: farsnewsir.pages.dev
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
-  ws-opts:
-    headers:
-      Host: farsnewsir.pages.dev
-    path: /
-- name: 🇺🇸US | 122ms | @V2rayNPVTConfig-3
-  type: vless
-  server: 192.255.149.219
-  port: 443
-  uuid: 9346a2f7-193d-4a9f-a64a-2386f530068e
+  server: 15.204.97.219
+  port: 23576
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
   udp: true
   tls: true
   flow: xtls-rprx-vision
-  servername: www.cloudflare.com
+  servername: fuck.rkn
   reality-opts:
-    public-key: 18bEDNtj1ORlPc0Sc7QhS0HCNLjwrY4vB3jpOxpmWDk
-    short-id: 96c3071ad2ae0e73
+    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
+    short-id: ''
   client-fingerprint: chrome
-- name: 🇺🇸US | 188ms | 🇺🇸 Join+Telegram:@Farah_
+- name: 🌐?? | 93ms | 🔵@chillguy_vpn-3
+  type: vmess
+  server: v53.emfast.top
+  port: 8881
+  uuid: afb659e0-ffab-471e-b682-696f8c5b3c47
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: pull.free.video.10010.com
+- name: '🇺🇸US | 97ms | ✅  @vistav2ray کانال ما '
+  type: vmess
+  server: 169.197.142.22
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+- name: 🇺🇸US | 98ms | 🇺🇸US-169.197.142.68-0170
+  type: ss
+  server: 169.197.142.68
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸US | 104ms | 🇺🇸[www.v2nodes.com] ss-U
+  type: ss
+  server: 23.150.152.38
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸US | 141ms | [🇺🇸]t.me/ConfigsHub
+  type: trojan
+  server: 66.212.28.12
+  port: 8620
+  password: afb659e0-ffab-471e-b682-696f8c5b3c47
+  udp: true
+  sni: t07.emfast.top
+- name: 🇺🇸US | 141ms | 美国 223
+  type: vless
+  network: ws
+  server: 38.107.236.166
+  port: 8443
+  uuid: 48572af1-d091-457b-a86e-4a457e99927f
+  servername: 3h-unitedstates3.09vpn.com
+  skip-cert-verify: true
+  tls: true
+  udp: true
+  packet-encoding: xudp
+  ws-opts:
+    headers:
+      Host: 3h-unitedstates3.09vpn.com
+    path: /vless/
+- name: 🌐?? | 160ms | ✅94@oneclickvpnkeys
+  type: trojan
+  server: t06.emfast.top
+  port: 3756
+  password: afb659e0-ffab-471e-b682-696f8c5b3c47
+  udp: true
+- name: 🇺🇸US | 167ms | 🇺🇸 Join+Telegram:@Farah_
   type: vmess
   server: 129.146.77.248
   port: 39495
@@ -63,104 +91,189 @@ proxies:
   ws-opts:
     path: /cctv13.m3u8
     headers: {}
-- name: 🇺🇸US | 206ms | @ghand_sheken-4
-  type: ss
-  server: 149.40.57.134
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸US | 209ms | 🇺🇸US-149.40.57.138-0225
-  type: ss
-  server: 149.40.57.138
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸US | 213ms | @AZARBAYJAB1-5
-  type: ss
-  server: 185.215.132.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: '🇺🇸US | 213ms | @appsooner کانال تلگرام '
-  type: ss
-  server: 38.22.17.139
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸US | 216ms | 🇺🇸US-38.121.43.225-0203
-  type: ss
-  server: 38.121.43.225
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸US | 217ms | 🇺🇸US-38.121.43.231-0210
+- name: 🇺🇸US | 187ms | 🇺🇸US-38.121.43.231-0175
   type: ss
   server: 38.121.43.231
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇺🇸US | 217ms | United States
+- name: '🇺🇸US | 188ms | 🇺🇸238172 | ⚡️Telegram = '
   type: ss
-  server: 149.40.57.133
+  server: 38.107.226.140
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇺🇸US | 217ms | 🇺🇸US-172.111.36.123-0204
+- name: 🇺🇸US | 188ms | 🇺🇸US-38.121.43.225-0168
   type: ss
-  server: 172.111.36.123
+  server: 38.121.43.225
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇺🇸US | 218ms | 🇺🇸US-38.22.17.219-0220
+- name: '🇺🇸US | 199ms | 🇺🇸 | تلگرام: @IRJetConfi'
   type: ss
-  server: 38.22.17.219
+  server: 15.204.246.111
+  port: 5498
+  cipher: aes-256-gcm
+  password: lGqs95QkFHo2NV
+  udp: true
+- name: 🇺🇸US | 207ms | 🇺🇸[www.v2nodes.com] ss-U
+  type: ss
+  server: 137.184.89.151
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇺🇸US | 253ms | @Shh_Proxy-New¹⁰
+- name: 🇨🇦CA | 228ms | 🇨🇦[www.v2nodes.com] ss-C
   type: ss
-  server: 15.204.247.244
-  port: 443
+  server: 51.222.155.113
+  port: 5601
   cipher: aes-256-gcm
-  password: pKEW8JPByTVTLtM
+  password: Y6R9pAtvxxzmGC
   udp: true
-- name: 🇺🇸US | 256ms | @FarazV2ray-8
+- name: 🇺🇸US | 232ms | 🇺🇸[www.v2nodes.com] ss-U
   type: ss
-  server: 198.98.53.130
-  port: 443
+  server: 138.197.89.234
+  port: 28960
   cipher: chacha20-ietf-poly1305
-  password: eDfN7SODQceIOmIAbtJJtK
+  password: DZRy4Q3QH0jUGfKFl2jDCZ
   udp: true
-- name: 🇺🇸US | 259ms | 🇺🇸US-193.151.160.18-0166
+- name: 🇺🇸US | 233ms | 🇺🇸US-193.151.160.18-0167
   type: ss
   server: 193.151.160.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: '🇺🇸US | 283ms | 🇺🇸 | تلگرام: @IRJetConfi'
-  type: vless
-  server: 169.40.42.89
+- name: 🇺🇸US | 234ms | @V2rayNGVPN > کانفیگ رای
+  type: ss
+  server: 193.151.160.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸US | 237ms | 🇺🇸 美国 | USA 7
+  type: trojan
+  server: 141.98.41.29
   port: 443
-  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  udp: true
+  sni: uuu-2-8uuu.ccc3cosmo.top
+  network: ws
+  ws-opts:
+    path: /images
+- name: 🇺🇸US | 237ms | 🌟 @MTproxy22_v2ray
+  type: ss
+  server: 162.251.62.31
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸US | 237ms | 🇺🇸US-149.40.57.138-0182
+  type: ss
+  server: 149.40.57.138
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸US | 245ms | @fastkanfig | سرور 8
+  type: vmess
+  server: 104.27.0.1
+  port: 443
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: vmess.lbw666.dpdns.org
+  tls: true
+  servername: vmess.lbw666.dpdns.org
+- name: 🇺🇸US | 249ms | 🇺🇸 Join+Telegram:@Farah_
+  type: vmess
+  server: 38.22.17.251
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: 🇺🇸US | 252ms | 🇺🇸 Join+Telegram:@Farah_
+  type: vmess
+  server: 38.22.17.64
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: 🇺🇸US | 252ms | 🇺🇸US_8_@Surfboardv2ray
+  type: vmess
+  server: 172.111.36.137
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: 🇺🇸US | 264ms | @V2rayNPVTConfig-4
+  type: vless
+  server: 172.96.164.66
+  port: 443
+  uuid: bb91dcce-035d-4759-b2d5-bd5bd63a283c
   udp: true
   tls: true
   flow: xtls-rprx-vision
-  servername: yahoo.com
+  servername: usanode.velox-network.org
   reality-opts:
-    public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
-    short-id: c39cc7310a
+    public-key: 3XDozLVIfNqaBb7viWiGxeraYaD7N0ejmmOpjPIV100
+    short-id: a1ab5a56bcca12
   client-fingerprint: chrome
-- name: 🇺🇸US | 283ms | @proxy_online_net
+- name: 🇺🇸US | 267ms | 🇺🇸 Join+Telegram:@Farah_
+  type: vmess
+  server: 172.111.38.246
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: 🇺🇸US | 285ms | 🇺🇸US-84.20.27.183-0165
+  type: ss
+  server: 84.20.27.183
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸US | 288ms | @Nexus_Panell چنل تلگرام
+  type: ss
+  server: 38.91.107.19
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸US | 292ms | Tel@MARAMBASHI 🇧🇷
+  type: vless
+  server: 185.95.231.156
+  port: 443
+  uuid: 1f8cf47a-b66a-4916-979f-26edfcf44eea
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  servername: www.apple.com
+  reality-opts:
+    public-key: 8eXftARun6KH38UZhuqIfPR1VF2DLS9RMBZEnF5k6To
+    short-id: a3a578ab
+  client-fingerprint: chrome
+- name: 🇺🇸US | 293ms | @proxy_online_net-3
   type: vless
   server: 169.40.42.231
   port: 443
@@ -173,19 +286,78 @@ proxies:
     public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
     short-id: c39cc7310a
   client-fingerprint: chrome
-- name: 🇺🇸US | 289ms | 美国 396
-  type: vmess
-  network: tcp
-  server: 172.111.36.137
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  skip-cert-verify: true
+- name: 🇺🇸US | 301ms | @Nexus_Panell چنل تلگرام
+  type: vless
+  server: 159.89.87.21
+  port: 28190
+  uuid: 14c80e0e-f7ce-4991-94fc-99a1db4a9b1e
+  udp: true
   tls: true
-  alterId: 0
-  cipher: auto
-- name: 🇺🇸US | 300ms | 🇺🇸 Join+Telegram:@Farah_
+  flow: xtls-rprx-vision
+  servername: aws.amazon.com
+  reality-opts:
+    public-key: ZJRnFU-1s1JOnO8E9uZ7b00l1fPEh63fGRbdBANFRno
+    short-id: ''
+  client-fingerprint: chrome
+- name: 🇯🇵JP | 306ms | 🇯🇵01 | ⚡Telegram = t.me/
+  type: ss
+  server: 138.2.6.122
+  port: 10001
+  cipher: aes-128-gcm
+  password: Vk1Zid3Cjybl80vYCWPk/g==
+  udp: true
+- name: '🇯🇵JP | 308ms | Channel id: @ConfigV2Ray'
+  type: ss
+  server: 8.216.16.102
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵JP | 309ms | @ConfigV2RayNG 🇯🇵-4
+  type: ss
+  server: 8.216.18.170
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵JP | 311ms | @ConfigV2RayNG 🇯🇵
+  type: ss
+  server: 168.138.205.100
+  port: 53758
+  cipher: aes-128-gcm
+  password: Bwlqh7GcFB
+  udp: true
+- name: 🇯🇵JP | 311ms | 🇯🇵07 | ⚡Telegram = t.me/
+  type: ss
+  server: 8.216.6.19
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵JP | 312ms | 🌐 @ConfigV2RayNG
+  type: ss
+  server: 47.91.15.111
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵JP | 312ms | @ConfigV2RayNG 🇯🇵-5
+  type: ss
+  server: 8.216.11.25
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵JP | 313ms | @ConfigV2RayNG 🇯🇵-3
+  type: ss
+  server: 8.209.221.183
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇺🇸US | 313ms | 🇺🇸US_10_@Surfboardv2ray
   type: vmess
-  server: 38.22.17.89
+  server: 162.251.62.44
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -193,47 +365,48 @@ proxies:
   udp: true
   tls: true
   servername: xmfhlpy.com
-- name: 🇺🇸US | 303ms | 🇺🇸[www.v2nodes.com] ss-U
+- name: 🇯🇵JP | 315ms | @ConfigV2RayNG 🇯🇵-2
   type: ss
-  server: 138.197.89.234
-  port: 28960
-  cipher: chacha20-ietf-poly1305
-  password: DZRy4Q3QH0jUGfKFl2jDCZ
+  server: 8.211.129.80
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
   udp: true
-- name: 🇺🇸US | 304ms | 美国 397
-  type: vmess
-  network: tcp
-  server: 172.111.36.253
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-- name: 🇺🇸US | 311ms | @B2Hub
+- name: 🇺🇸US | 318ms | @VPsave-15
   type: vless
-  server: 47.253.226.114
-  port: 443
-  uuid: 055a1ce8-2a16-4a0d-a2c2-22826c9b2413
+  server: 38.83.114.83
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
   tls: true
   flow: xtls-rprx-vision
-  servername: www.cloudflare.com
+  servername: cloudflare.com
   reality-opts:
-    public-key: Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc
-    short-id: ''
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
   client-fingerprint: chrome
-- name: 🇺🇸US | 312ms | 美国 387
-  type: vmess
-  network: tcp
-  server: 67.220.95.49
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-- name: '🇺🇸US | 333ms | Telegram 👉🏼 @planB_net  '
+- name: 🇯🇵JP | 318ms | @V2ray_Alpha🐆 5
+  type: ss
+  server: 8.216.18.139
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵JP | 320ms | @vasl_bashim
+  type: ss
+  server: 8.209.222.150
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇺🇸US | 324ms | @FarazV2ray-6
+  type: ss
+  server: 198.46.171.187
+  port: 23331
+  cipher: chacha20-ietf-poly1305
+  password: A6034C4106C14A54EBB79A3F9B843297
+  udp: true
+- name: '🇺🇸US | 355ms | Telegram 👉🏼 @planB_net  '
   type: vless
   server: 169.40.42.168
   port: 443
@@ -246,66 +419,16 @@ proxies:
     public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
     short-id: c39cc7310a
   client-fingerprint: chrome
-- name: '🇺🇸US | 336ms | Channel : @Daily_Configs'
-  type: vless
-  server: 169.40.42.35
-  port: 443
-  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
-  udp: true
-  tls: true
-  flow: xtls-rprx-vision
-  servername: yahoo.com
-  reality-opts:
-    public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
-    short-id: c39cc7310a
-  client-fingerprint: chrome
-- name: 🇨🇦CA | 341ms | 🇨🇦[www.v2nodes.com] ss-C
+- name: 🇺🇸US | 399ms | تو کانال نتورلد نباشید ق
   type: ss
-  server: 51.222.136.236
-  port: 8882
+  server: 15.204.246.108
+  port: 8881
   cipher: aes-256-gcm
   password: kDWvXYZoTBcGkC4
   udp: true
-- name: 🇺🇸US | 388ms | 美国 391
-  type: vmess
-  network: tcp
-  server: 162.251.62.42
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-- name: 🇺🇸US | 399ms | 🇺🇸 Join+Telegram:@Farah_
-  type: vmess
-  server: 38.91.106.182
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- name: 🇺🇸US | 399ms | 美国 393
-  type: vmess
-  network: tcp
-  server: 162.251.62.35
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-- name: 🌐?? | 400ms | @ConfigV2RayNG 🇯🇵
-  type: ss
-  server: jpa.123069.xyz
-  port: 53758
-  cipher: aes-128-gcm
-  password: Bwlqh7GcFB
-  udp: true
-- name: 🇺🇸US | 404ms | @VPsave-25
+- name: 🇺🇸US | 420ms | 🇩🇪𝙏𝙚𝙡𝙚𝙜𝙧𝙖𝙢⫸@𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨
   type: vless
-  server: 169.40.42.74
+  server: 45.144.112.55
   port: 443
   uuid: d65cc14c-f53f-4fe2-b262-97856601319c
   udp: true
@@ -316,67 +439,126 @@ proxies:
     public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
     short-id: c39cc7310a
   client-fingerprint: chrome
-- name: 🇺🇸US | 414ms | 🇺🇸 Join+Telegram:@Farah_
-  type: vless
-  server: 67.220.73.204
-  port: 16016
-  uuid: 814bd064-544d-4255-a070-5705c03f6da9
-  udp: true
-  tls: true
-  flow: xtls-rprx-vision
-  servername: www.apple.com
-  reality-opts:
-    public-key: k2hPp0tTW0Da-HK94wYpSCLbuK44LfGqC2MSJIM1Ti0
-    short-id: 48050fab
-  client-fingerprint: chrome
-- name: 🇩🇪DE | 437ms | @Shh_Proxy-New⁶
+- name: 🇳🇱NL | 436ms | 🇳🇱[www.v2nodes.com] ss-N
   type: ss
-  server: 47.91.74.232
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  udp: true
-- name: 🇩🇪DE | 438ms | @v2ray_configs_pools > ک
-  type: ss
-  server: 47.245.167.223
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  udp: true
-- name: 🇩🇪DE | 440ms | @v2raybaaz
-  type: ss
-  server: 8.209.117.187
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  udp: true
-- name: 🇳🇱NL | 470ms | @hex_proxy ⁵-2
-  type: ss
-  server: 193.29.139.147
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 🇬🇧GB | 471ms | 🇬🇧[www.v2nodes.com] ss-G
-  type: ss
-  server: 198.244.202.215
+  server: 151.241.19.29
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇫🇷FR | 476ms | 🇫🇷[www.v2nodes.com] ss-F
+- name: 🇳🇱NL | 446ms | 🇳🇱NL-109.201.152.181-019
   type: ss
-  server: 38.109.228.110
+  server: 109.201.152.181
+  port: 443
+  cipher: aes-128-cfb
+  password: shadowsocks
+  udp: true
+- name: 🇫🇷FR | 448ms | 7
+  type: ss
+  server: 79.137.99.183
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇳🇱NL | 477ms | @sora1co-11
+- name: 🇳🇱NL | 453ms | @FarazV2ray-10
   type: ss
-  server: 193.29.139.198
+  server: 82.38.31.182
   port: 8080
   cipher: chacha20-ietf-poly1305
   password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: 🇳🇱NL | 457ms | 🇬🇧GB-82.38.31.210-0206
+  type: ss
+  server: 82.38.31.210
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: 🇬🇧GB | 459ms | ss-141.98.101.179
+  type: ss
+  server: 141.98.101.179
+  port: 443
+  cipher: aes-128-gcm
+  password: shadowsocks
+  udp: true
+- name: 🇳🇱NL | 465ms | @SylphNet | 2026-06-27 0
+  type: ss
+  server: 82.38.31.190
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: 🇳🇱NL | 468ms | @FarazV2ray
+  type: ss
+  server: 82.38.31.194
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: 🌐ES | 471ms | 🇪🇸ES-5.188.181.201-0317
+  type: ss
+  server: 5.188.181.201
+  port: 9027
+  cipher: aes-256-cfb
+  password: EXN3S3eQpjE7EJu8
+  udp: true
+- name: 🇳🇱NL | 473ms | @proxy_online_net-2
+  type: ss
+  server: 82.38.31.201
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: 🇳🇱NL | 475ms | V2rayng_Fast
+  type: ss
+  server: 82.38.31.204
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: 🇳🇱NL | 475ms | 🇬🇧GB-82.38.31.184-0205
+  type: ss
+  server: 82.38.31.184
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: 🇳🇱NL | 479ms | 英国 024
+  type: ss
+  network: tcp
+  server: 82.38.31.212
+  port: 8080
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  skip-cert-verify: false
+  udp: false
+  cipher: chacha20-ietf-poly1305
+- name: 🌐ES | 479ms | 🇪🇸ES-5.188.181.201-5255
+  type: ss
+  server: 5.188.181.201
+  port: 9003
+  cipher: aes-256-cfb
+  password: JdmRK9gMEqFgs8nP
+  udp: true
+- name: 🇩🇪DE | 480ms | @ICV2RAY-3
+  type: ss
+  server: 8.211.56.98
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  udp: true
+- name: 🌐ES | 481ms | 🇪🇸ES-5.188.181.201-0290
+  type: ss
+  server: 5.188.181.201
+  port: 9029
+  cipher: aes-256-cfb
+  password: dU3DSNS8wYPXzEKw
+  udp: true
+- name: '🇩🇪DE | 482ms | @FarazV2ray '
+  type: ss
+  server: 47.91.91.33
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   udp: true
 - name: 🇳🇱NL | 482ms | @AZARBAYJB1🧐 1
   type: ss
@@ -385,312 +567,215 @@ proxies:
   cipher: chacha20-ietf-poly1305
   password: oZIoA69Q8yhcQV8ka3Pa3A
   udp: true
-- name: '🇯🇵JP | 483ms | 🇯🇵237067 | ⚡️Telegram = '
-  type: vmess
-  server: 161.33.20.255
-  port: 8880
-  uuid: e0856508-d693-450a-a099-455091dc4f25
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: ws
-  ws-opts:
-    path: /e0856508-d693-450a-a099-455091dc4f25-vm
-    headers:
-      Host: 161.33.20.255
-- name: 🇫🇷FR | 485ms | 🇫🇷[www.v2nodes.com] ss-F
+- name: 🇩🇪DE | 483ms | @EXPRESSVPN_420-New⁴
   type: ss
-  server: 167.17.64.175
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇷FR | 487ms | 🇫🇷[www.v2nodes.com] ss-F
-  type: ss
-  server: 172.99.189.142
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇳🇱NL | 514ms | @FarazV2ray-13
-  type: ss
-  server: 82.38.31.156
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  udp: true
-- name: 🌐CH | 515ms | 🇨🇭 Zurich, ZH, Switzerla
-  type: ss
-  server: 208.69.78.133
+  server: 47.254.169.3
   port: 443
-  cipher: chacha20-ietf-poly1305
-  password: ncIkubmoDGslAA
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   udp: true
-- name: 🇬🇧GB | 523ms | ss-141.98.101.182
+- name: 🇩🇪DE | 483ms | @Selinc-3
   type: ss
-  server: 141.98.101.182
+  server: 8.220.90.125
   port: 443
-  cipher: aes-128-gcm
-  password: shadowsocks
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   udp: true
-- name: 🇳🇱NL | 527ms | @V2raySaman-2
-  type: ss
-  server: 82.38.31.194
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 🌐IT | 528ms | 🇮🇹[www.v2nodes.com] ss-I
-  type: ss
-  server: 202.50.253.90
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🌐IT | 531ms | 🇮🇹_IT_意大利_IPV4 (2)
-  type: ss
-  server: 202.50.253.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇳🇱NL | 533ms | @FarazV2ray-11
-  type: ss
-  server: 82.38.31.219
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: '🇳🇱NL | 534ms | 🇳🇱237644 | ⚡️Telegram = '
-  type: ss
-  server: 82.38.31.191
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 🇳🇱NL | 539ms | @FarazV2ray-7
+- name: 🇳🇱NL | 483ms | @FarazV2ray-9
   type: ss
   server: 82.38.31.165
   port: 443
   cipher: chacha20-ietf-poly1305
   password: oZIoA69Q8yhcQV8ka3Pa3A
   udp: true
-- name: 🌐IT | 543ms | 🇮🇹_IT_意大利_IPV4 (6)
-  type: ss
-  server: 202.50.253.72
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🌐IT | 545ms | 🇮🇹_IT_意大利_IPV4 (3)
-  type: ss
-  server: 202.50.253.54
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇳🇱NL | 545ms | @FarazV2ray-15
-  type: ss
-  server: 82.38.31.35
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  udp: true
-- name: 🇳🇱NL | 547ms | 🇬🇧GB-82.38.31.48-0258
-  type: ss
-  server: 82.38.31.48
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  udp: true
-- name: 🇰🇷KR | 548ms | 澳大利亚 020
-  type: vmess
-  network: tcp
-  server: 129.154.61.196
-  port: 800
-  uuid: a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0
-  skip-cert-verify: true
-  alterId: 0
-  cipher: auto
-- name: 🇺🇸US | 549ms | 美国 300
-  type: vmess
-  network: tcp
-  server: 38.110.1.246
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  udp: true
-  alterId: 0
-  cipher: auto
-- name: 🇬🇧GB | 550ms | 🇦🇹[www.v2nodes.com] ss-A
-  type: ss
-  server: 82.110.60.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇳🇱NL | 551ms | @FarazV2ray-2
-  type: ss
-  server: 82.38.31.195
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 🇳🇱NL | 551ms | @FarazV2ray-12
-  type: ss
-  server: 82.38.31.202
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 🌐ES | 560ms | 🇪🇸ES-5.188.181.201-0307
-  type: ss
-  server: 5.188.181.201
-  port: 9041
-  cipher: aes-256-cfb
-  password: U6qnYRhfyDmn8sgn
-  udp: true
-- name: 🇺🇸US | 572ms | 美国 292
-  type: vmess
-  network: tcp
-  server: 67.220.95.3
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  tls: false
-  alterId: 0
-  cipher: aes-128-gcm
-- name: 🇩🇪DE | 573ms | 德国 023
-  type: vmess
-  network: tcp
-  server: 193.108.117.61
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-- name: 🇳🇱NL | 583ms | @vasl_bashim-3
-  type: hysteria2
-  server: 171.22.183.158
-  port: 42848
-  password: 04920673-035c-410d-94e4-5b1469d3fb6f
-  udp: true
-  skip-cert-verify: false
-  sni: 171.22.183.158
-- name: 🇳🇱NL | 588ms | @KAFING_2-5
+- name: 🇳🇱NL | 483ms | @KAFING_2-9
   type: ss
   server: 82.38.31.199
   port: 8080
   cipher: chacha20-ietf-poly1305
   password: k1dBOmOB4oqi7Ump37a1bQ
   udp: true
-- name: 🇸🇬SG | 588ms | ss-149.88.106.73
+- name: 🇳🇱NL | 484ms | @FarazV2ray-3
   type: ss
-  server: 149.88.106.73
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  server: 82.38.31.62
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
   udp: true
-- name: 🌐?? | 590ms | @vpnbaz
-  type: vless
-  server: free-amsterdam-node-1.cloudwidecdn.com
-  port: 443
-  uuid: 44ae52b9-76fc-444d-8e43-186b4384b80a
-  udp: true
-  tls: true
-  flow: xtls-rprx-vision
-  servername: www.apple.com
-  reality-opts:
-    public-key: PryGoq51ilG0eLUPl9i0xCvmk1xpwkyFSr_tG4GNLlU
-    short-id: 1d86d17709852910
-  client-fingerprint: chrome
-- name: 🇸🇬SG | 592ms | 🇸🇬[www.v2nodes.com] ss-S
+- name: 🇳🇱NL | 485ms | @FarazV2ray-2
   type: ss
-  server: 149.88.107.74
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇳🇱NL | 604ms | @OutlineReleasedKey-4
-  type: vless
-  server: 51.158.206.34
-  port: 23576
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-  udp: true
-  tls: true
-  flow: xtls-rprx-vision
-  servername: fuck.rkn
-  reality-opts:
-    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-    short-id: '01'
-  client-fingerprint: chrome
-- name: 🌐LT | 607ms | ⚡03 | ⚡Telegram =
-  type: ss
-  server: 195.238.126.20
-  port: 9078
-  cipher: aes-256-cfb
-  password: JCJpbRbQZNw9XFZG
-  udp: true
-- name: 🇳🇱NL | 612ms | @FarazV2ray-6
-  type: ss
-  server: 82.38.31.200
+  server: 82.38.31.206
   port: 8080
   cipher: chacha20-ietf-poly1305
   password: k1dBOmOB4oqi7Ump37a1bQ
   udp: true
-- name: 🌐ES | 627ms | 🇪🇸ES-5.188.181.201-0294
+- name: 🇳🇱NL | 486ms | @FarazV2ray-8
   type: ss
-  server: 5.188.181.201
-  port: 9037
-  cipher: aes-256-cfb
-  password: TN2YqghxeFDKZfLU
+  server: 82.38.31.187
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
   udp: true
-- name: 🇩🇪DE | 628ms | @EXPRESSVPN_420-New³
+- name: 🇳🇱NL | 486ms | @FarazV2ray-11
+  type: ss
+  server: 82.38.31.218
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: 🇫🇷FR | 488ms | 🇫🇷[www.v2nodes.com] ss-F
+  type: ss
+  server: 167.17.64.175
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇳🇱NL | 489ms |  telegram @mtmvpn
+  type: ss
+  server: 213.176.16.147
+  port: 1080
+  cipher: chacha20-ietf-poly1305
+  password: h4DvY5AJqopnzop4dSuyaegyGqOKNkNz
+  udp: true
+- name: 🇩🇪DE | 492ms | @vpnbaz🇩🇪
+  type: ss
+  server: 47.245.173.25
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  udp: true
+- name: 🌐?? | 494ms | @ICV2RAY-5
+  type: ss
+  server: leviko-ch3741.shopingggg.ir
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇩🇪DE | 498ms | @EXPRESSVPN_420-New³
   type: ss
   server: 47.254.167.157
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   udp: true
-- name: 🇬🇧GB | 629ms | @OutlineReleasedKey
-  type: vless
-  server: 51.89.194.151
-  port: 2053
-  uuid: 7a321450-69a3-4fe5-b347-ad2169e5d284
-  udp: true
-  tls: true
-  servername: www.apple.com
-  reality-opts:
-    public-key: OZR8SI6JUFl7nNcJHJb9gMFs_l9so3FRoYVHGNE9MFA
-    short-id: c36042c276917a43
-  client-fingerprint: chrome
-- name: 🇩🇪DE | 633ms | 🇩🇪 Join+Telegram:@Farah_
+- name: 🇫🇷FR | 500ms | 🇫🇷[www.v2nodes.com] ss-F
   type: ss
-  server: 47.254.183.65
+  server: 23.162.152.22
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🌐CH | 502ms | 🇨🇭 Zurich, ZH, Switzerla
+  type: ss
+  server: 79.127.184.75
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🌐IT | 504ms | 🇮🇹_IT_意大利_IPV4 (6)
+  type: ss
+  server: 202.50.253.72
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🌐IT | 506ms | 🇮🇹IT_1|1.6MB/s
+  type: ss
+  server: 202.50.253.63
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷FR | 507ms | 🇫🇷[www.v2nodes.com] ss-F
+  type: ss
+  server: 167.17.64.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🌐IT | 509ms | 🇮🇹_IT_意大利_IPV4 (3)
+  type: ss
+  server: 202.50.253.54
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: '🇩🇪DE | 517ms | Channel : @Daily_Configs'
+  type: vmess
+  server: 178.105.180.142
+  port: 4443
+  uuid: b99e21ea-def6-4645-ae5b-a304f906f32b
+  alterId: 0
+  cipher: auto
+  udp: true
+- name: 🇩🇪DE | 522ms | @V2ray_confiig-5
+  type: ss
+  server: 8.211.56.24
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   udp: true
-- name: 🇩🇪DE | 633ms | @ConfigV2RayNG
-  type: vless
-  server: 191.44.118.152
-  port: 443
-  uuid: 8c0676ea-ac9f-4de5-9c6f-b0de31e38704
-  udp: true
-  tls: true
-  flow: xtls-rprx-vision
-  servername: node-de.webstealing.cc
-  reality-opts:
-    public-key: 9-1h5QIACA5yQlzJDGh5ag_n4cvNhH4n6Ca2y3HDBjc
-    short-id: b07db271aacb7c23
-  client-fingerprint: chrome
-- name: 🇬🇧GB | 645ms | 🇬🇧GB-146.70.61.37-0253
+- name: 🇩🇪DE | 527ms | @FarazV2ray-4
   type: ss
-  server: 146.70.61.37
-  port: 8080
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
+  server: 8.209.96.89
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   udp: true
-- name: 🇩🇪DE | 648ms | 🇩🇪All¹ | @BigSmoke_Confi
+- name: '🇯🇵JP | 542ms | Channel id: @ConfigV2Ray'
+  type: ss
+  server: 47.74.49.154
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🌐PL | 553ms | 🇵🇱01 | ⚡Telegram = t.me/
+  type: ss
+  server: 217.30.10.44
+  port: 9076
+  cipher: aes-256-cfb
+  password: S2zDyyPcmZN2h8EC
+  udp: true
+- name: 🌐BG | 556ms | @sora1co-9
+  type: ss
+  server: 213.183.63.60
+  port: 9054
+  cipher: aes-256-cfb
+  password: VcFuyXvND2yQWSFY
+  udp: true
+- name: '🇬🇧GB | 572ms | 🇬🇧238164 | ⚡️Telegram = '
+  type: vmess
+  server: 57.129.132.223
+  port: 80
+  uuid: a25cbf11-2908-4a1b-a3a8-9a571777dca3
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  ws-opts:
+    path: /vmess/?ed
+    headers:
+      Host: google.com
+- name: 🌐LT | 575ms | ⚡03 | ⚡Telegram = t.me%2
+  type: ss
+  server: 195.238.126.20
+  port: 9012
+  cipher: aes-256-cfb
+  password: xaupMUvhptwxdDUg
+  udp: true
+- name: '🇭🇰HK | 581ms | 🇭🇰 香港 | HKG #1'
+  type: vmess
+  server: 47.244.120.197
+  port: 36703
+  uuid: 45b83519-9c4f-4052-a11b-02e017b636d4
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  ws-opts:
+    path: /arki
+    headers: {}
+- name: 🇩🇪DE | 583ms | 🇩🇪All¹ | @BigSmoke_Confi
   type: vless
   server: 9.247.23.209
   port: 443
@@ -703,9 +788,16 @@ proxies:
     public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
     short-id: ''
   client-fingerprint: chrome
-- name: 🇫🇷FR | 651ms | @NOFILTERING2
+- name: 🌐LT | 584ms | ⚡02 | ⚡Telegram = t.me/e
+  type: ss
+  server: 195.238.126.20
+  port: 9068
+  cipher: aes-256-cfb
+  password: mwgRg9hRq3b4Qnwb
+  udp: true
+- name: 🇬🇧GB | 586ms | @V2ray_confiig-15
   type: vless
-  server: 163.245.42.56
+  server: 104.164.82.74
   port: 443
   uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
   udp: true
@@ -716,14 +808,253 @@ proxies:
     public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
     short-id: ''
   client-fingerprint: chrome
-- name: 🇳🇱NL | 667ms | @FarazV2ray-14
-  type: ss
-  server: 82.38.31.215
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇩🇪DE | 587ms | @V2rayNPVTConfig-9
+  type: vless
+  server: 37.46.199.138
+  port: 443
+  uuid: 5f3e8043-289f-0004-98e1-3d07f30b8140
   udp: true
-- name: 🇰🇷KR | 676ms | 🇰🇷[www.v2nodes.com] vles
+  tls: true
+  flow: xtls-rprx-vision
+  servername: brointelengence.com
+  reality-opts:
+    public-key: 6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY
+    short-id: 1c3e8241a8743df9
+  client-fingerprint: chrome
+- name: 🇰🇷KR | 588ms | 韩国 016
+  type: vmess
+  network: ws
+  server: 132.145.80.230
+  port: 80
+  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
+  udp: true
+  alterId: 0
+  cipher: auto
+  ws-opts:
+    headers:
+      Host: kr02.a0a.xyz
+    path: /cctv13.m3u8
+- name: 🇩🇪DE | 590ms | @OutlineReleasedKey-5
+  type: vmess
+  server: 193.108.117.61
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: 🇫🇷FR | 615ms | 🇫🇷FR_23_@Surfboardv2ray
+  type: vmess
+  server: 46.105.222.157
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: '🇳🇱NL | 623ms | [11378] - Telegram : @V2'
+  type: vless
+  server: 185.121.179.122
+  port: 443
+  uuid: 63c5f8b3-3d3d-46a9-ae1f-58635cdaf891
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  servername: de.stream-node6.com
+  reality-opts:
+    public-key: wpZDT_592emHu309qN-7-qceofbMJzoAdIx9m9RFJGg
+    short-id: 98753667b2406829
+  client-fingerprint: chrome
+- name: 🇳🇱NL | 624ms | @vasl_bashim-2
+  type: hysteria2
+  server: 171.22.183.158
+  port: 42848
+  password: 04920673-035c-410d-94e4-5b1469d3fb6f
+  udp: true
+  skip-cert-verify: false
+  sni: 171.22.183.158
+- name: 🇩🇪DE | 625ms | @VPsave-24
+  type: vless
+  server: 152.53.182.222
+  port: 8443
+  uuid: 9e42c913-9d18-46ba-8017-93bcd6fce6c2
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  servername: www.github.com
+  reality-opts:
+    public-key: KUQhgWGcF7u_dkKk4O4gULb6yydXNfooDq13yiTtbFU
+    short-id: 10e6b484e4ec
+  client-fingerprint: chrome
+- name: 🇩🇪DE | 631ms | 🇩🇪All⁴ | @BigSmoke_Confi
+  type: vless
+  server: 93.123.101.198
+  port: 443
+  uuid: a346c521-7a7f-452b-9356-a4893feb5982
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  servername: de14-r.bankai.party
+  reality-opts:
+    public-key: FWitre1jinQR7qz5HQ0q2Q4Gg9xA9B0SyizCziN7Ch0
+    short-id: ''
+  client-fingerprint: chrome
+- name: 🌐?? | 634ms | 比利时 003
+  type: vless
+  network: ws
+  server: OV-Germany1.09vpn.com
+  port: 80
+  uuid: 7d74eae4-8a06-4306-a923-ad686f30bf26
+  skip-cert-verify: false
+  udp: true
+  encryption: none
+  xudp: true
+  packet-encoding: xudp
+  ws-opts:
+    headers:
+      Host: OV-Germany1.09vpn.com
+    path: /vless/
+- name: 🌐SE | 644ms | @V2rayNPVTConfig-6
+  type: vless
+  server: 150.241.87.52
+  port: 443
+  uuid: ecc0e60a-f2cc-4266-8353-b228df89730a
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  servername: pl.galacticworld.online
+  reality-opts:
+    public-key: GBO_paFyK9FihgPMH8r_vHa4IKMkSGfvAQ2fhPK_1H4
+    short-id: ''
+  client-fingerprint: chrome
+- name: 🇸🇬SG | 646ms | 🇸🇬04 | ⚡Telegram = t.me/
+  type: ss
+  server: 68.183.227.236
+  port: 8080
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+  udp: true
+- name: 🌐?? | 652ms | 韩国2|@ripaojiedian
+  type: hysteria2
+  server: kd1.kr.fastline0927.com
+  port: 443
+  password: LYJ3SvPxkqdHy1HvgeJcPfFU
+  udp: true
+  skip-cert-verify: true
+  sni: kd1.kr.fastline0927.com
+- name: 🌐CH | 653ms | @OutlineReleasedKey-4
+  type: vmess
+  server: 186.190.215.4
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: 🌐DK | 656ms | @VPsave-27
+  type: vless
+  server: 144.31.242.217
+  port: 3443
+  uuid: 6b9e1acd-643a-446a-be0b-a59f85d8e9dc
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  servername: dan.appict.vip
+  reality-opts:
+    public-key: 4fD2bZLgwAjMkggeLpddM3wdlCfx3eLJghtthLOr8Vg
+    short-id: 419f18419de495ed
+  client-fingerprint: chrome
+- name: '🌐?? | 659ms | 𝐂𝐡𝐚𝐧𝐧𝐞𝐥: @AZARBAYJAB1-3'
+  type: vless
+  server: edge.bookmai.com
+  port: 443
+  uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  servername: mother-earth.fyi
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+    short-id: ''
+  client-fingerprint: chrome
+- name: 🇬🇧GB | 660ms | 🇬🇧GB-146.70.61.37-0310
+  type: ss
+  server: 146.70.61.37
+  port: 8080
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+  udp: true
+- name: 🇩🇪DE | 662ms | 🇩🇪[www.v2nodes.com] vles
+  type: vless
+  server: 57.129.41.216
+  port: 80
+  uuid: 7d90f043-ed7f-40c9-ac2f-352987904958
+  udp: true
+  tls: false
+  network: ws
+  ws-opts:
+    path: /vless/
+    headers:
+      Host: ov-germany1.09vpn.com
+- name: 🌐MX | 668ms | 🇺🇸 美国 | USA 12
+  type: trojan
+  server: 216.238.79.83
+  port: 8443
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  udp: true
+  sni: uuu-2-8uuu.ccc3cosmo.top
+  network: ws
+  ws-opts:
+    path: /images
+- name: 🇸🇬SG | 669ms | 🟣99@oneclickvpnkeys
+  type: vless
+  server: 45.32.126.249
+  port: 443
+  uuid: 96288035-2526-4bc6-83f2-efbe3814d6c3
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  servername: www.microsoft.com
+  reality-opts:
+    public-key: 4ZGbaBrIMTMJtJCzU-vyyLPT1nMVXSEadUYdxL6jQUk
+    short-id: aac3e885ab704d81
+  client-fingerprint: chrome
+- name: 🌐SE | 674ms | @OutlineReleasedKey-2
+  type: vless
+  server: 62.93.166.155
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: chrome
+- name: 🌐IT | 675ms | @ICV2RAY-2
+  type: vless
+  server: 57.131.38.163
+  port: 2053
+  uuid: 06184d34-c8c0-403b-9df7-f5cbd865650f
+  udp: true
+  tls: true
+  servername: www.cloudflare.com
+  reality-opts:
+    public-key: r0dikfj3S7_pyyxCvciNVDIlCHhM3JUgWbqCOOeAIVI
+    short-id: 26add55edd7d1e11
+  client-fingerprint: chrome
+- name: 🇩🇪DE | 678ms | 🇩🇪[www.v2nodes.com] ss-D
+  type: ss
+  server: 47.254.149.216
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  udp: true
+- name: 🇰🇷KR | 679ms | 🇰🇷[www.v2nodes.com] vles
   type: vless
   server: 152.69.226.63
   port: 25555
@@ -734,340 +1065,36 @@ proxies:
   ws-opts:
     path: /
     headers: {}
-- name: 🌐LV | 694ms | ⚡02 | ⚡Telegram = t.me
-  type: ss
-  server: 185.135.86.175
-  port: 9094
-  cipher: aes-256-cfb
-  password: rpgbNnU9rDDU4aWZ
-  udp: true
-- name: 🇺🇸US | 701ms | 美国 009
+- name: '🌐SE | 684ms | Channel : @Daily_Configs'
   type: vless
-  network: ws
-  server: 104.18.37.228
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  tls: false
-  ws-opts:
-    headers:
-      Host: free.nadun.store
-    path: /
-- name: 🇫🇷FR | 735ms | ᴛᴇʟᴇɢʀᴀᴍ ɪᴅ = @ꜰxxɴᴇᴛ👑-2
-  type: vmess
-  server: 23.162.152.127
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- name: '🌐?? | 743ms | @OutlineReleasedKey #6'
-  type: hysteria2
-  server: promo.betust.net
-  port: 443
-  password: d4ca9415f0eac7897472e1e5b86d2e96
-  udp: true
-  skip-cert-verify: true
-- name: '🌐AE | 771ms | @OutlineReleasedKey #3'
-  type: hysteria2
-  server: 128.254.186.38
-  port: 13337
-  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
-  udp: true
-  skip-cert-verify: false
-  sni: mother-earth.fyi
-- name: 🌐?? | 798ms | 🛜15@oneclickvpnkeys
-  type: vless
-  server: sc-thenetherlands2.09vpn.com
-  port: 80
-  uuid: e73df646-1f62-41bf-8c50-653497d603d0
-  udp: true
-  tls: false
-  network: ws
-  ws-opts:
-    path: /vless/
-    headers: {}
-- name: 🇳🇱NL | 808ms | @meliproxyy-14
-  type: vless
-  server: 79.182.70.192
-  port: 443
-  uuid: 26843758-24de-4f76-b5d0-624038e353c4
-  udp: true
-  tls: true
-  servername: 15d7fft.nl11.h1clayd.click
-  reality-opts:
-    public-key: xv6OUZcyzEHXFMTfumuJH-1Rd4NQ0cdmWikek4mm0m4
-    short-id: c71118d9399fb8c2
-  client-fingerprint: chrome
-- name: 🌐?? | 815ms | @v2ray_phoenix-4
-  type: vless
-  server: demsn.welnax.ir
-  port: 9443
-  uuid: 7a46821a-fbd6-36e8-6a92-31b25d114920
+  server: 62.93.166.168
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
   tls: true
   flow: xtls-rprx-vision
-  servername: demsn.welnax.ir
-- name: 🌐ES | 816ms | 🇪🇸ES-5.188.181.201-0295
+  servername: cloudflare.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: chrome
+- name: 🇩🇪DE | 686ms | @ConfigV2RayNG-12
   type: ss
-  server: 5.188.181.201
-  port: 9027
-  cipher: aes-256-cfb
-  password: EXN3S3eQpjE7EJu8
-  udp: true
-- name: 🇺🇸US | 816ms | @ConfigV2RayNG-5
-  type: vless
-  server: 195.211.98.43
+  server: 47.254.174.203
   port: 443
-  uuid: 1b4b11d5-4c2d-4533-9a55-636757cdee94
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   udp: true
-  tls: true
-  flow: xtls-rprx-vision
-  servername: www.cloudflare.com
-  reality-opts:
-    public-key: xPnpkXu5qfwIArlHKvJsqKJnGdGbJK1tT2GzWMyLohA
-    short-id: 9c56fddf237e8eaf
-  client-fingerprint: chrome
-- name: 🇺🇸US | 826ms | >>@freeland8::US
-  type: ss
-  server: 15.204.246.108
-  port: 8881
-  cipher: aes-256-gcm
-  password: kDWvXYZoTBcGkC4
-  udp: true
-- name: 🇩🇪DE | 870ms | 德国 048
+- name: 🌐VN | 695ms | 🇻🇳[www.v2nodes.com] vles
   type: vless
-  network: ws
-  server: 91.107.182.189
-  port: 993
-  uuid: 978d2a58-bd01-4b61-b953-dc8e66728460
-  servername: hw8.iranichergh.com.
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
-  flow: ''
-  ws-opts:
-    headers:
-      Host: hw8.iranichergh.com.
-- name: 🇩🇪DE | 871ms | YFZ 565 @Outline_Vpn
-  type: vless
-  server: 91.107.185.86
-  port: 16893
-  uuid: 80256d6f-7cd3-4a3a-8df6-2981e52551dc
-  udp: true
-  tls: true
-  servername: play.google.com
-  reality-opts:
-    public-key: dpmXAfLC6-Sf6cPjkQKGx_NliRQRFZ_oUiiPA5ALW0I
-    short-id: 849711f2b99d1176
-  client-fingerprint: chrome
-- name: 🌐?? | 879ms | 🇫🇷 法国 | FRA
-  type: vless
-  server: pub.plumstatic.com
-  port: 443
-  uuid: c9c0a897-3a9a-461d-9185-50654ed88180
-  udp: true
-  tls: true
-  servername: pub.plumstatic.com
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: pub.plumstatic.com
-- name: 🌐?? | 889ms | MTMVPN-151
-  type: vless
-  server: 5da0f2t.de40.hopnode.icu
-  port: 443
-  uuid: 2da4ad05-f029-43a1-927c-fa50b817f2b5
-  udp: true
-  tls: true
-  servername: 5da0f2t.de40.hopnode.icu
-  reality-opts:
-    public-key: wlk0wR76szPRM8sZx_s0ARqzHreR-JYQGh8lW2wNFlg
-    short-id: 940b4190cc186320
-  client-fingerprint: chrome
-- name: 🌐?? | 943ms | 🇺🇸 1127 | Join➡️@ConfigV
-  type: vmess
-  server: dog-us.kunlun01dns.com
-  port: 21011
-  uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
-  alterId: 0
-  cipher: auto
-  udp: true
-- name: 🇳🇱NL | 945ms | @proxy_online_net-2
-  type: ss
-  server: 82.38.31.181
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 🇭🇰HK | 974ms | @ConfigV2RayNG-3
-  type: vless
-  server: 103.238.227.211
-  port: 21003
-  uuid: 52d2187c-34e1-40fd-a6f5-0a74ff7d3e9a
-  udp: true
-  tls: true
-  servername: www.cloudflare.com
-  reality-opts:
-    public-key: EXU8eOS1kf_ROqC68NO-zbzRFGx7U5zE6WvjxRzYeTo
-    short-id: eb9539689690d35c
-  client-fingerprint: chrome
-- name: 🌐SE | 997ms | 瑞士 002
-  type: vless
-  network: grpc
-  server: 138.124.86.230
-  port: 48115
-  uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
-  servername: 138-124-86-230.sslip.io
-  tls: true
-  client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: 138-124-86-230-sslip-io
-- name: 🇯🇵JP | 1005ms | @ConfigV2RayNG-9
-  type: ss
-  server: 47.74.0.207
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇷🇺RU | 1020ms | 美国 733
-  type: vless
-  network: tcp
-  server: 196.240.125.226
-  port: 8443
-  uuid: f961f022-999a-4ab0-b875-d19c03ad2c1c
-  servername: api-v1-6b0f0c5e.vmagnum.win
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-- name: 🇳🇱NL | 1022ms | @V2rayNPVTConfig-6
-  type: vless
-  server: 78.159.246.83
-  port: 445
-  uuid: 37af0181-5598-4aad-a040-d926bcb65757
-  udp: true
-  tls: true
-  servername: passport.yandex.ru
-  network: grpc
-  grpc-opts:
-    grpc-service-name: grpc
-  reality-opts:
-    public-key: VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA
-    short-id: ''
-  client-fingerprint: chrome
-- name: 🇩🇪DE | 1055ms | 🇩🇪 Frankfurt am Main, HE
-  type: ss
-  server: 136.176.66.193
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: SWBJ2eOCrLJkAAA
-  udp: true
-- name: '🌐SE | 1090ms | @VPsave #1'
-  type: hysteria2
-  server: 2.27.23.242
-  port: 443
-  password: 96c05d38-f509-4968-8970-4a11918983ec
-  udp: true
-  skip-cert-verify: false
-  sni: se-reserv.alderfield.apruxdomain.xyz
-- name: 🇺🇸US | 1136ms | 美国 553
-  type: vless
-  network: ws
-  server: 104.24.92.11
-  port: 2087
-  uuid: 71748931-046a-4b26-a61f-81f87950fda5
-  servername: vpn.parsvisit.org
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
-  ws-opts:
-    headers:
-      Host: vpn.parsvisit.org
-    path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
-- name: 🇳🇱NL | 1165ms | @FarazV2ray-5
-  type: ss
-  server: 82.38.31.204
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 🌐AE | 1183ms | 荷兰 001
-  type: vless
-  network: ws
-  server: 95.174.68.188
-  port: 14430
-  uuid: 965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0
-  servername: 95.174.68.188
-  tls: false
-  ws-opts:
-    headers:
-      Host: 95.174.68.188
-    path: /vless
-- name: 🇺🇸US | 1190ms | @v2raybaaz ¹
-  type: ss
-  server: 15.204.233.41
-  port: 8882
-  cipher: aes-256-gcm
-  password: kDWvXYZoTBcGkC4
-  udp: true
-- name: 🌐?? | 1214ms | @VPsave-30
-  type: vless
-  server: e60764t.pl2.safetunn.shop
-  port: 443
-  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
-  udp: true
-  tls: true
-  servername: e60764t.pl2.safetunn.shop
-  reality-opts:
-    public-key: PELR6pxfhmhxKDgNzqGSF8TmZvlPs4qTzy6kPHcfDxU
-    short-id: e28362d4f89cc20d
-  client-fingerprint: chrome
-- name: 🇷🇺RU | 1231ms | @VPsave-31
-  type: vless
-  server: 45.88.176.232
-  port: 24476
-  uuid: f89f6a45-0ef5-463e-b0ce-10ceb7ba6044
-  udp: true
-  tls: true
-  servername: d58353g.nl5.h1clayd.lol
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 29f03bb27727
-  reality-opts:
-    public-key: m-mEwvXLTkkE8MgtmyVzTwEOl_deiiepHav6McPkZ30
-    short-id: ca97165046a795de
-  client-fingerprint: chrome
-- name: 🇺🇸US | 1332ms | @VPsave-17
-  type: vless
-  server: 45.138.100.248
-  port: 14430
-  uuid: ae908ff5-f749-402c-af25-e6e9aef4d6bb
+  server: 150.95.109.109
+  port: 2086
+  uuid: b83faafc-cbb7-4655-99d4-2c4c39a49d1b
   udp: true
   tls: false
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: 45.138.100.248
-- name: 🌐FI | 1376ms | 🇫🇮[www.v2nodes.com] ss-F
-  type: ss
-  server: 213.176.92.148
-  port: 40647
-  cipher: aes-256-gcm
-  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
-  udp: true
-- name: 🇩🇪DE | 1446ms | MTMVPN-11-2
+- name: 🌐?? | 700ms | @meliproxyy-3
   type: vless
-  server: 177.3.216.57
+  server: leviko-de7255.shopingggg.ir
   port: 443
   uuid: 1d1eda2e-0bd7-4478-877b-1c5425c6c4dd
   udp: true
@@ -1078,257 +1105,869 @@ proxies:
     public-key: yr_opKG6DGTppNDXkk-DhGSYJZXbb9o-caexk2FZO38
     short-id: 8f3c6e2a1b5d4f09
   client-fingerprint: chrome
-- name: 🌐BY | 1459ms | 白俄罗斯 001
-  type: vless
-  network: ws
-  server: 178.172.227.228
-  port: 14430
-  uuid: b6e5dc56-836f-48c1-9163-b0b0b43b647d
-  tls: false
-  ws-opts:
-    headers:
-      Host: 178.172.227.228
-    path: /vless
-- name: 🇮🇳IN | 1527ms | 美国 008
-  type: vless
-  network: ws
-  server: 13.140.56.100
-  port: 14430
-  uuid: 68512eac-cd53-4de3-8d1e-08f6e04af1a9
-  tls: false
-  ws-opts:
-    headers:
-      Host: 13.140.56.100
-    path: /vless
-- name: 🌐BY | 1760ms | 🇧🇾[www.v2nodes.com] vles
-  type: vless
-  server: 178.172.227.124
-  port: 10443
-  uuid: 1af36694-b548-4b18-89a0-bc076eab4ed7
-  udp: true
-  tls: false
-- name: 🌐?? | 1998ms | ᴛᴇʟᴇɢʀᴀᴍ ɪᴅ = @ꜰxxɴᴇᴛ🍍
-  type: vless
-  server: xray-fqer2v7f-workspace-v5kuc1.cloady.io
-  port: 443
-  uuid: 04716e85-9051-f320-8d18-a6e4396b80ac
+- name: 🌐AT | 706ms | ZikkOVpnBot | کانفیگ مخص
+  type: vmess
+  server: 154.47.19.225
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
-  servername: xray-fqer2v7f-workspace-v5kuc1.cloady.io
-  network: ws
-  ws-opts:
-    path: /ffeb22b7540ede98
-    headers:
-      Host: xray-fqer2v7f-workspace-v5kuc1.cloady.io
-- name: 🇯🇵JP | 2121ms | 法国 015
+  servername: xmfhlpy.com
+- name: 🇳🇱NL | 716ms | @v2ray_phoenix-4
   type: vless
-  network: ws
-  server: 62.106.75.37
+  server: 195.206.235.72
   port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  servername: jp3.yohototo.top
-  skip-cert-verify: false
+  uuid: 26843758-24de-4f76-b5d0-624038e353c4
+  udp: true
   tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: unsafe
-  ws-opts:
-    headers:
-      Host: jp3.yohototo.top
-    path: /tyxyws
-- name: 🇯🇵JP | 2344ms | 🇯🇵[www.v2nodes.com] ss-J
-  type: ss
-  server: 47.245.40.193
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🌐LT | 2649ms | Tel@MARAMBASHI 🇫🇮
+  servername: 71b840t.de7.h1clayd.click
+  reality-opts:
+    public-key: 3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE
+    short-id: e572b6579ea525d4
+  client-fingerprint: chrome
+- name: 🇩🇪DE | 727ms | 🇩🇪 德国 | DEU 3
   type: vless
-  server: 89.40.0.183
+  server: 179.254.166.7
+  port: 443
+  uuid: a5ab68e6-705d-4df6-af68-a6968d11f0bb
+  udp: true
+  tls: true
+  servername: slotsecondary.cleanfoodshop.org
+  network: grpc
+  grpc-opts:
+    grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
+- name: 🇺🇸US | 735ms | 🔵@chillguy_vpn-2
+  type: vless
+  server: 104.26.13.54
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇺🇸US | 740ms | 🇱🇰[www.v2nodes.com] vles
+  type: vless
+  server: 104.18.37.228
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇺🇸US | 751ms | @V2rayNPVTConfig-8
+  type: vless
+  server: 103.246.248.3
+  port: 443
+  uuid: 2268adb8-613b-42ec-85d4-abc53051517b
+  udp: true
+  tls: true
+  servername: pl.slopworks.co.uk
+- name: 🌐?? | 752ms | @Nexus_Panell چنل تلگرام
+  type: vmess
+  server: vlesse.fsonwon.tech
+  port: 443
+  uuid: 1100b632-d82f-4427-ae6b-608cbeb48d46
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  ws-opts:
+    path: /vmess
+    headers:
+      Host: vlesse.fsonwon.tech
+  tls: true
+  servername: vlesse.fsonwon.tech
+- name: 🇺🇸US | 753ms | @filembad-6
+  type: vless
+  server: 172.67.68.157
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🌐?? | 772ms | 🇳🇱[www.v2nodes.com] vles
+  type: vless
+  server: nl.alpheratzz.org
+  port: 8443
+  uuid: fedcf544-dc4f-4160-affc-d6aa35fc7e58
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  servername: api-v1-6b10251e.vmagnum.win
+- name: '🇺🇸US | 787ms | 🇱🇰 LK_46 #1'
+  type: vless
+  server: 8.6.112.86
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇺🇸US | 787ms | @filembad-5
+  type: vless
+  server: 104.21.57.43
+  port: 80
+  uuid: 9f1d1576-30a9-4234-a268-0c9156abdb95
+  udp: true
+  tls: false
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: fi.dokhtarekhob.my.id
+- name: 🇨🇦CA | 789ms | @filembad
+  type: vless
+  server: 162.159.135.42
+  port: 80
+  uuid: 9f1d1576-30a9-4234-a268-0c9156abdb95
+  udp: true
+  tls: false
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: fi.dokhtarekhob.my.id
+- name: 🌐?? | 793ms | 🟣100@oneclickvpnkeys
+  type: vless
+  server: platform128.golnamakcert.top
+  port: 80
+  uuid: e13cf851-b4fd-413b-8d49-146e6eb8e5d4
+  udp: true
+  tls: false
+  network: ws
+  ws-opts:
+    path: /platform128
+    headers:
+      Host: platform128.halalkhor.info
+- name: 🇳🇱NL | 798ms | @FarazV2ray-7
+  type: vless
+  server: 87.199.205.28
+  port: 443
+  uuid: 501a2da5-cb22-4a3f-915e-e3b821d1d62d
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  servername: vkvd754.okcdn.ru
+  reality-opts:
+    public-key: W-9zyiOq287RtXVTZlTFbSDJ0Mx8joyBLJoA7ZE7eBw
+    short-id: dd3519f8d7626e05
+  client-fingerprint: chrome
+- name: '🌐?? | 807ms | @OutlineReleasedKey #6'
+  type: hysteria2
+  server: promo.betust.net
+  port: 443
+  password: d4ca9415f0eac7897472e1e5b86d2e96
+  udp: true
+  skip-cert-verify: true
+- name: 🌐BG | 825ms | @OutlineReleasedKey-6
+  type: vless
+  server: 195.123.226.21
+  port: 443
+  uuid: 6589c320-db68-43cd-a273-b46299bab355
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  servername: gateway.icloud.com
+  reality-opts:
+    public-key: rabtI-ymNXBUvYYRwAw8DiR-1pdP7U0WPIaCBHEkgzo
+    short-id: 77bb0d07bddbc832
+  client-fingerprint: chrome
+- name: 🇳🇱NL | 835ms | 🇩🇪All⁵ | @BigSmoke_Confi
+  type: vless
+  server: 45.86.61.133
+  port: 443
+  uuid: e2f3ddd0-10f1-421f-b684-4c943986da65
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  servername: deepl.com
+  reality-opts:
+    public-key: GwjzHvbNB5Wn6Jj7E3WSc5pc32bjeJCvv9yf0ibDnRs
+    short-id: 15affa0af66dfc79
+  client-fingerprint: chrome
+- name: 🇺🇸US | 850ms | @filembad-4
+  type: vless
+  server: 104.26.10.228
+  port: 80
+  uuid: 9f1d1576-30a9-4234-a268-0c9156abdb95
+  udp: true
+  tls: false
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: fi.dokhtarekhob.my.id
+- name: 🇩🇪DE | 854ms | [🇩🇪]t.me/ConfigsHub
+  type: vless
+  server: 99.86.127.15
+  port: 443
+  uuid: 7df34350-ff59-41a2-a5b4-cb6d335f7c0d
+  udp: true
+  tls: true
+  servername: d2ex4nxd2e01ub.cloudfront.net
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: d2ex4nxd2e01ub.cloudfront.net
+- name: 🌐?? | 856ms | 🇩🇪 Join+Telegram:@Farah_
+  type: trojan
+  server: sclass-c2.catcat321.com
+  port: 20003
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  udp: true
+  sni: hk.catxstar.com
+- name: '🇷🇺RU | 863ms | Channel : @Daily_Configs'
+  type: vless
+  server: 196.240.125.227
+  port: 8443
+  uuid: fedcf544-dc4f-4160-affc-d6aa35fc7e58
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  servername: api-v1-6b10251e.vmagnum.win
+- name: 🌐EE | 869ms | @OutlineReleasedKey-3
+  type: vless
+  server: 193.3.189.14
   port: 443
   uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
   udp: true
   tls: true
-  servername: bdc5a0t.lt3.h1clayd.click
+  servername: ea3933t.fi1.h1clayd.click
   reality-opts:
-    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
-    short-id: 0b7a02ad3ef5b4e3
+    public-key: WAUjpahuVwoBV0yxsKiEUQZC5lm5IGAm7DwRMAo6ogY
+    short-id: 8bb8b79f1b956c75
   client-fingerprint: chrome
-- name: 🇩🇪DE | 2698ms |  ⚜️𝗝𝗼𝗶𝗻 ➠[Telegram:tik7n
+- name: 🇩🇪DE | 904ms | 🇬🇧 英国 | GBR 4
+  type: trojan
+  server: 77.239.98.161
+  port: 443
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  udp: true
+  sni: 0o3vr2n5k2.bpuk2026.top
+  network: ws
+  ws-opts:
+    path: /images
+- name: '🌐?? | 904ms | Channel : @proxy_kafee'
+  type: vless
+  server: fr-free.fastestrelay.com
+  port: 443
+  uuid: 364D2D52-E61E-4E52-80EC-2BC6BDF15349
+  udp: true
+  tls: true
+  servername: fr-free.fastestrelay.com
+  network: ws
+  ws-opts:
+    path: /700gvl
+    headers:
+      Host: fr-free.fastestrelay.com
+- name: 🌐?? | 911ms | @V2ray_Alpha🎗️ 3
+  type: vless
+  server: 8d3887t.nl25.h1clayd.shop
+  port: 443
+  uuid: 2d6b68d0-8376-4338-8225-db1c8226a6eb
+  udp: true
+  tls: true
+  servername: 8d3887t.nl25.h1clayd.shop
+  reality-opts:
+    public-key: U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM
+    short-id: 3c32e1d148f1b29c
+  client-fingerprint: chrome
+- name: 🌐?? | 920ms | @meliproxyy-6
+  type: vless
+  server: leviko-ru0432.shopingggg.ir
+  port: 8443
+  uuid: f961f022-999a-4ab0-b875-d19c03ad2c1c
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  servername: api-v1-6b0f0c5e.vmagnum.win
+- name: 🇬🇧GB | 961ms | @VPsave-10
+  type: vless
+  server: 194.147.88.91
+  port: 20116
+  uuid: cc84e386-b814-4cc8-bef1-a0732da9a6b3
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  servername: betmenvpn.store
+  reality-opts:
+    public-key: vKicZlVpd7651wM2KZDhGiltH0Hip9US32q83VQYMiA
+    short-id: c8ac2d3510a3907b
+  client-fingerprint: chrome
+- name: 🇺🇸US | 966ms | 🇭🇰 香港 | HKG 7
+  type: trojan
+  server: 141.98.41.28
+  port: 443
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  udp: true
+  sni: hkk-2-8hhh.ccc3cosmo.top
+  network: ws
+  ws-opts:
+    path: /images
+- name: 🌐AE | 998ms | 🇦🇪[www.v2nodes.com] vles
+  type: vless
+  server: 95.174.68.188
+  port: 14430
+  uuid: 965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0
+  udp: true
+  tls: false
+  servername: 95.174.68.188
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: 95.174.68.188
+- name: 🇯🇵JP | 1106ms | @ConfigV2RayNG-4
+  type: vless
+  server: 62.106.70.68
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  udp: true
+  tls: true
+  servername: jp3.yohototo.top
+  network: ws
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: 🇩🇪DE | 1110ms | @Selinc-2
   type: ss
-  server: 8.211.57.86
+  server: 8.209.72.224
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   udp: true
-- name: 🇳🇱NL | 2825ms | 🟣31@oneclickvpnkeys
+- name: 🌐?? | 1125ms | @ConfigV2RayNG-2
   type: vless
-  server: 152.70.58.201
+  server: static.237.152.62.46.clients.your-server.de
+  port: 8009
+  uuid: d5d738da-85e7-5ed0-fad0-491488c77ccf
+  udp: true
+  tls: true
+  servername: hy.cksurge.ir
+- name: 🌐?? | 1140ms | ᴛᴇʟᴇɢʀᴀᴍ ɪᴅ = @ꜰxxɴᴇᴛ🐳
+  type: vmess
+  server: s12.ecotelnetwork.com
+  port: 44580
+  uuid: 1b4eea04-b2cd-44c2-b274-fff60b74a6d7
+  alterId: 0
+  cipher: auto
+  udp: true
+- name: 🌐?? | 1192ms | @VPsave-17
+  type: vless
+  server: 666c5ax.pl2.safetunn.shop
   port: 443
-  uuid: 8892e34a-339b-4526-b88d-cf68c516231c
+  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
+  udp: true
+  tls: true
+  servername: 666c5ax.pl2.safetunn.shop
+  reality-opts:
+    public-key: yNaYpFyMOz-IXCl_EeN5MNsjnfp7UD8Kln05HQbA90Q
+    short-id: 46ec3354b646c793
+  client-fingerprint: chrome
+- name: 🇺🇸US | 1251ms | Tel-@ProxyMtAlpha🐏5
+  type: vmess
+  server: 141.193.213.21
+  port: 8443
+  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: matrix.phonicsindia.mobi
+  tls: true
+  servername: matrix.phonicsindia.mobi
+- name: 🌐?? | 1261ms | MTMVPN-148
+  type: vless
+  server: cdn2.plumstatic.com
+  port: 443
+  uuid: c9c0a897-3a9a-461d-9185-50654ed88180
+  udp: true
+  tls: true
+  servername: cdn2.plumstatic.com
+  network: ws
+  ws-opts:
+    path: /ws
+    headers: {}
+- name: 🇺🇸US | 1310ms | @ConfigV2RayNG
+  type: vless
+  server: 104.16.10.72
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  udp: true
+  tls: true
+  servername: jp3.yohototo.top
+  network: ws
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: 🌐?? | 1448ms | 🔵@chillguy_vpn
+  type: vmess
+  server: farsh.barfobaroon.ir
+  port: 10443
+  uuid: 93167556-bd88-4571-90c3-71e31d7a3bc9
+  alterId: 0
+  cipher: auto
+  udp: true
+- name: 🇳🇱NL | 1559ms | @Shh_Proxy-New⁷
+  type: vless
+  server: 164.37.224.246
+  port: 443
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  udp: true
+  tls: true
+  servername: 717252g.nl8.h1clayd.click
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 204adda7e3da
+  reality-opts:
+    public-key: PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU
+    short-id: d3bd772514c87d28
+  client-fingerprint: chrome
+- name: 🇩🇪DE | 1574ms | @ConfigV2RayNG-8
+  type: ss
+  server: 47.245.180.177
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  udp: true
+- name: 🇺🇸US | 1622ms | ⚡06 | ⚡Telegram = t.me/e
+  type: vless
+  server: 205.186.112.19
+  port: 443
+  uuid: f1a04d4c-56b3-4f93-a4ec-91a5039a48bd
   udp: true
   tls: true
   flow: xtls-rprx-vision
-  servername: www.nvidia.com
+  servername: www.amazon.com
   reality-opts:
-    public-key: Hg_ivwbClYmR-SEHdoGgq4yEk6ltbjS5c4yiQRa4_28
-    short-id: 52c723e0fad49689
+    public-key: cwao9PnlNhUTd19WxIKAOdAjkaqVJihY0d2WOR8I2WY
+    short-id: cce23a6bce3bc925
   client-fingerprint: chrome
-- name: 🇯🇵JP | 3088ms | 🇯🇵04 | ⚡Telegram = t.me
+- name: 🌐CH | 1627ms | 🇲🇾 马来西亚 | MYS 3
+  type: trojan
+  server: 179.43.156.121
+  port: 443
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  udp: true
+  sni: 44-ml-2.ccc4vortex.top
+  network: ws
+  ws-opts:
+    path: /images
+- name: 🇧🇷BR | 1684ms | @ConfigV2RayNG-14
+  type: vless
+  server: 103.119.15.175
+  port: 443
+  uuid: 89be587f-0e93-4c67-822e-98ad0a56c29e
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  servername: www.amazon.com
+  reality-opts:
+    public-key: vQgrNIQTmbTIqtauDixzp2ePvd-aK_zlTctIDRPk3wQ
+    short-id: ce90a4459f024897
+  client-fingerprint: chrome
+- name: 🌐AM | 1747ms | 🇬🇧 英国 | GBR
+  type: trojan
+  server: 88.218.92.205
+  port: 443
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  udp: true
+  sni: 0o3vr2n5k2.bpuk2026.top
+  network: ws
+  ws-opts:
+    path: /images
+- name: 🇩🇪DE | 1795ms | 🇭🇰 香港 | HKG 5
+  type: trojan
+  server: 91.99.169.165
+  port: 8443
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  udp: true
+  sni: hkk-2-8hhh.ccc3cosmo.top
+  network: ws
+  ws-opts:
+    path: /images
+- name: 🌐?? | 1856ms | 🇩🇪 德国 | DEU
+  type: vless
+  server: gery.dimoby.ir
+  port: 80
+  uuid: 3b91c6b2-d867-43ff-be4b-5d0fea797110
+  udp: true
+  tls: false
+  network: ws
+  ws-opts:
+    path: /WEbSOCKLET
+    headers:
+      Host: gery.dimoby.ir
+- name: 🇩🇪DE | 1875ms | ss-8.220.83.236
   type: ss
-  server: 8.216.8.185
+  server: 8.220.83.236
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  udp: true
+- name: 🇩🇪DE | 1890ms | 🇲🇾 马来西亚 | MYS 2
+  type: trojan
+  server: 62.171.141.237
+  port: 2053
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  udp: true
+  sni: 44-ml-2.ccc4vortex.top
+  network: ws
+  ws-opts:
+    path: /images
+- name: 🇩🇪DE | 1947ms | 🇺🇸 Join+Telegram:@Farah_
+  type: vless
+  server: 153.56.230.6
+  port: 443
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  udp: true
+  tls: true
+  servername: 0592efg.us8.h1clayd.click
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 99f2107b03f8
+  reality-opts:
+    public-key: cO3wYHISTeorXcM8ffaDCDdqZ-olBQL-GyZqb-W7rTk
+    short-id: bd8f712209a9c283
+  client-fingerprint: chrome
+- name: 🌐?? | 2031ms | 📲98@oneclickvpnkeys
+  type: vless
+  server: fi3.nucu4ka.space
+  port: 4443
+  uuid: a7c34591-cc3c-49fb-a270-6f4ef8e12de3
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  servername: bobaibiba.site
+  reality-opts:
+    public-key: s4PV1QA4WKqHma7AKJDTzzv5fJLg3b2BtmPVdk_0Qyg
+    short-id: b6e0c5d0f2d5f45d
+  client-fingerprint: chrome
+- name: 🌐ES | 2054ms | @vpnbaz-2
+  type: vless
+  server: 46.28.71.247
+  port: 443
+  uuid: 12c53e32-e589-47d6-b857-e4132294f767
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  servername: www.cloudflare.com
+  reality-opts:
+    public-key: v4MuZIvFrTPT5GHMSaPryUAbIZlLstmsUTzmC1E-JTE
+    short-id: 0dfc23fe80778c00
+  client-fingerprint: chrome
+- name: 🌐?? | 2159ms | 🇺🇸 机场推荐:dafei.de 美国 26_I
+  type: vmess
+  server: www.shopify.com
+  port: 443
+  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  ws-opts:
+    path: /hls/cctv5phd.m3u8
+    headers:
+      Host: guanwang.awsno.com
+  tls: true
+  servername: guanwang.awsno.com
+- name: '🇯🇵JP | 2224ms | Channel id: @ConfigV2Ray'
+  type: ss
+  server: 47.74.40.243
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
   udp: true
-- name: 🌐IT | 3562ms | 🇮🇹[www.v2nodes.com] ss-I
-  type: ss
-  server: 185.164.175.81
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸US | 2278ms | @ConfigV2RayNG-10
+  type: vless
+  server: 179.254.94.184
+  port: 443
+  uuid: 2f12e5b5-6ce7-47ab-88b9-6110c1a3fc60
   udp: true
-- name: 🇯🇵JP | 3833ms | 🌐 @ConfigV2RayNG
-  type: ss
-  server: 47.91.15.111
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
+  tls: true
+  flow: xtls-rprx-vision
+  servername: www.bing.com
+  reality-opts:
+    public-key: q49v36UVMNsNION3nn-cQU6_8VwgM_psm1s5z7XVaWc
+    short-id: e6052385636f0700
+  client-fingerprint: chrome
+- name: 🇺🇸US | 2284ms | @Nexus_Panell چنل تلگرام
+  type: vless
+  server: 172.64.155.209
+  port: 443
+  uuid: 55b3fd10-3658-40a2-8951-ec90932d1d30
   udp: true
+  tls: true
+  servername: sinavm2.soft10.ir
+  network: ws
+  ws-opts:
+    path: /SiNAVM-SiNAVM-SiNAVM-SiNAVM
+    headers:
+      Host: sinavm2.soft10.ir
+- name: 🇨🇦CA | 2647ms | 🇨🇦[www.v2nodes.com] ss-C
+  type: ss
+  server: 51.222.141.125
+  port: 445
+  cipher: aes-256-gcm
+  password: zDNVedRFPQexG9v
+  udp: true
+- name: 🇩🇪DE | 2753ms | 🏳[www.v2nodes.com] ss-
+  type: ss
+  server: 213.202.208.199
+  port: 7001
+  cipher: aes-256-gcm
+  password: RexnBgU7EV5ADxG
+  udp: true
+- name: 🇷🇺RU | 2909ms | @outline_ir
+  type: vless
+  server: 45.15.179.54
+  port: 443
+  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
+  udp: true
+  tls: true
+  servername: bdc5a0t.lt4.h1clayd.click
+  reality-opts:
+    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
+    short-id: 0b7a02ad3ef5b4e3
+  client-fingerprint: chrome
+- name: 🇺🇸US | 3552ms | @ConfigV2RayNG 🇺🇸
+  type: vmess
+  server: 192.9.250.241
+  port: 443
+  uuid: ee716238-0808-4db5-a6be-145dab475114
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  ws-opts:
+    path: /linkvws
+    headers:
+      Host: avgobeat.org
+  tls: true
+  servername: avgobeat.org
+- name: 🇬🇧GB | 3793ms | @vpnbaz
+  type: vless
+  server: 83.147.18.3
+  port: 443
+  uuid: 9f61cdf4-810d-4052-bbc7-2da0c8e20104
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  servername: www.cloudflare.com
+  reality-opts:
+    public-key: 3iVJAIGPx6JMlhlRmfpGrHkSmLpHJ4CPvBBH7KsFrFA
+    short-id: fd8cf7e1173f0edb
+  client-fingerprint: chrome
 proxy-groups:
 - name: ♻️ 自动选优
   type: url-test
   proxies: &id001
-  - 🇺🇸US | 46ms | 美国 252
-  - 🇺🇸US | 117ms | 美国 398
-  - 🇺🇸US | 121ms | 美国 540
-  - 🇺🇸US | 122ms | @V2rayNPVTConfig-3
-  - 🇺🇸US | 188ms | 🇺🇸 Join+Telegram:@Farah_
-  - 🇺🇸US | 206ms | @ghand_sheken-4
-  - 🇺🇸US | 209ms | 🇺🇸US-149.40.57.138-0225
-  - 🇺🇸US | 213ms | @AZARBAYJAB1-5
-  - '🇺🇸US | 213ms | @appsooner کانال تلگرام '
-  - 🇺🇸US | 216ms | 🇺🇸US-38.121.43.225-0203
-  - 🇺🇸US | 217ms | 🇺🇸US-38.121.43.231-0210
-  - 🇺🇸US | 217ms | United States
-  - 🇺🇸US | 217ms | 🇺🇸US-172.111.36.123-0204
-  - 🇺🇸US | 218ms | 🇺🇸US-38.22.17.219-0220
-  - 🇺🇸US | 253ms | @Shh_Proxy-New¹⁰
-  - 🇺🇸US | 256ms | @FarazV2ray-8
-  - 🇺🇸US | 259ms | 🇺🇸US-193.151.160.18-0166
-  - '🇺🇸US | 283ms | 🇺🇸 | تلگرام: @IRJetConfi'
-  - 🇺🇸US | 283ms | @proxy_online_net
-  - 🇺🇸US | 289ms | 美国 396
-  - 🇺🇸US | 300ms | 🇺🇸 Join+Telegram:@Farah_
-  - 🇺🇸US | 303ms | 🇺🇸[www.v2nodes.com] ss-U
-  - 🇺🇸US | 304ms | 美国 397
-  - 🇺🇸US | 311ms | @B2Hub
-  - 🇺🇸US | 312ms | 美国 387
-  - '🇺🇸US | 333ms | Telegram 👉🏼 @planB_net  '
-  - '🇺🇸US | 336ms | Channel : @Daily_Configs'
-  - 🇨🇦CA | 341ms | 🇨🇦[www.v2nodes.com] ss-C
-  - 🇺🇸US | 388ms | 美国 391
-  - 🇺🇸US | 399ms | 🇺🇸 Join+Telegram:@Farah_
-  - 🇺🇸US | 399ms | 美国 393
-  - 🌐?? | 400ms | @ConfigV2RayNG 🇯🇵
-  - 🇺🇸US | 404ms | @VPsave-25
-  - 🇺🇸US | 414ms | 🇺🇸 Join+Telegram:@Farah_
-  - 🇩🇪DE | 437ms | @Shh_Proxy-New⁶
-  - 🇩🇪DE | 438ms | @v2ray_configs_pools > ک
-  - 🇩🇪DE | 440ms | @v2raybaaz
-  - 🇳🇱NL | 470ms | @hex_proxy ⁵-2
-  - 🇬🇧GB | 471ms | 🇬🇧[www.v2nodes.com] ss-G
-  - 🇫🇷FR | 476ms | 🇫🇷[www.v2nodes.com] ss-F
-  - 🇳🇱NL | 477ms | @sora1co-11
+  - '🇺🇸US | 58ms | Channel : @Daily_Configs'
+  - 🌐?? | 93ms | 🔵@chillguy_vpn-3
+  - '🇺🇸US | 97ms | ✅  @vistav2ray کانال ما '
+  - 🇺🇸US | 98ms | 🇺🇸US-169.197.142.68-0170
+  - 🇺🇸US | 104ms | 🇺🇸[www.v2nodes.com] ss-U
+  - 🇺🇸US | 141ms | [🇺🇸]t.me/ConfigsHub
+  - 🇺🇸US | 141ms | 美国 223
+  - 🌐?? | 160ms | ✅94@oneclickvpnkeys
+  - 🇺🇸US | 167ms | 🇺🇸 Join+Telegram:@Farah_
+  - 🇺🇸US | 187ms | 🇺🇸US-38.121.43.231-0175
+  - '🇺🇸US | 188ms | 🇺🇸238172 | ⚡️Telegram = '
+  - 🇺🇸US | 188ms | 🇺🇸US-38.121.43.225-0168
+  - '🇺🇸US | 199ms | 🇺🇸 | تلگرام: @IRJetConfi'
+  - 🇺🇸US | 207ms | 🇺🇸[www.v2nodes.com] ss-U
+  - 🇨🇦CA | 228ms | 🇨🇦[www.v2nodes.com] ss-C
+  - 🇺🇸US | 232ms | 🇺🇸[www.v2nodes.com] ss-U
+  - 🇺🇸US | 233ms | 🇺🇸US-193.151.160.18-0167
+  - 🇺🇸US | 234ms | @V2rayNGVPN > کانفیگ رای
+  - 🇺🇸US | 237ms | 🇺🇸 美国 | USA 7
+  - 🇺🇸US | 237ms | 🌟 @MTproxy22_v2ray
+  - 🇺🇸US | 237ms | 🇺🇸US-149.40.57.138-0182
+  - 🇺🇸US | 245ms | @fastkanfig | سرور 8
+  - 🇺🇸US | 249ms | 🇺🇸 Join+Telegram:@Farah_
+  - 🇺🇸US | 252ms | 🇺🇸 Join+Telegram:@Farah_
+  - 🇺🇸US | 252ms | 🇺🇸US_8_@Surfboardv2ray
+  - 🇺🇸US | 264ms | @V2rayNPVTConfig-4
+  - 🇺🇸US | 267ms | 🇺🇸 Join+Telegram:@Farah_
+  - 🇺🇸US | 285ms | 🇺🇸US-84.20.27.183-0165
+  - 🇺🇸US | 288ms | @Nexus_Panell چنل تلگرام
+  - 🇺🇸US | 292ms | Tel@MARAMBASHI 🇧🇷
+  - 🇺🇸US | 293ms | @proxy_online_net-3
+  - 🇺🇸US | 301ms | @Nexus_Panell چنل تلگرام
+  - 🇯🇵JP | 306ms | 🇯🇵01 | ⚡Telegram = t.me/
+  - '🇯🇵JP | 308ms | Channel id: @ConfigV2Ray'
+  - 🇯🇵JP | 309ms | @ConfigV2RayNG 🇯🇵-4
+  - 🇯🇵JP | 311ms | @ConfigV2RayNG 🇯🇵
+  - 🇯🇵JP | 311ms | 🇯🇵07 | ⚡Telegram = t.me/
+  - 🇯🇵JP | 312ms | 🌐 @ConfigV2RayNG
+  - 🇯🇵JP | 312ms | @ConfigV2RayNG 🇯🇵-5
+  - 🇯🇵JP | 313ms | @ConfigV2RayNG 🇯🇵-3
+  - 🇺🇸US | 313ms | 🇺🇸US_10_@Surfboardv2ray
+  - 🇯🇵JP | 315ms | @ConfigV2RayNG 🇯🇵-2
+  - 🇺🇸US | 318ms | @VPsave-15
+  - 🇯🇵JP | 318ms | @V2ray_Alpha🐆 5
+  - 🇯🇵JP | 320ms | @vasl_bashim
+  - 🇺🇸US | 324ms | @FarazV2ray-6
+  - '🇺🇸US | 355ms | Telegram 👉🏼 @planB_net  '
+  - 🇺🇸US | 399ms | تو کانال نتورلد نباشید ق
+  - 🇺🇸US | 420ms | 🇩🇪𝙏𝙚𝙡𝙚𝙜𝙧𝙖𝙢⫸@𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨
+  - 🇳🇱NL | 436ms | 🇳🇱[www.v2nodes.com] ss-N
+  - 🇳🇱NL | 446ms | 🇳🇱NL-109.201.152.181-019
+  - 🇫🇷FR | 448ms | 7
+  - 🇳🇱NL | 453ms | @FarazV2ray-10
+  - 🇳🇱NL | 457ms | 🇬🇧GB-82.38.31.210-0206
+  - 🇬🇧GB | 459ms | ss-141.98.101.179
+  - 🇳🇱NL | 465ms | @SylphNet | 2026-06-27 0
+  - 🇳🇱NL | 468ms | @FarazV2ray
+  - 🌐ES | 471ms | 🇪🇸ES-5.188.181.201-0317
+  - 🇳🇱NL | 473ms | @proxy_online_net-2
+  - 🇳🇱NL | 475ms | V2rayng_Fast
+  - 🇳🇱NL | 475ms | 🇬🇧GB-82.38.31.184-0205
+  - 🇳🇱NL | 479ms | 英国 024
+  - 🌐ES | 479ms | 🇪🇸ES-5.188.181.201-5255
+  - 🇩🇪DE | 480ms | @ICV2RAY-3
+  - 🌐ES | 481ms | 🇪🇸ES-5.188.181.201-0290
+  - '🇩🇪DE | 482ms | @FarazV2ray '
   - 🇳🇱NL | 482ms | @AZARBAYJB1🧐 1
-  - '🇯🇵JP | 483ms | 🇯🇵237067 | ⚡️Telegram = '
-  - 🇫🇷FR | 485ms | 🇫🇷[www.v2nodes.com] ss-F
-  - 🇫🇷FR | 487ms | 🇫🇷[www.v2nodes.com] ss-F
-  - 🇳🇱NL | 514ms | @FarazV2ray-13
-  - 🌐CH | 515ms | 🇨🇭 Zurich, ZH, Switzerla
-  - 🇬🇧GB | 523ms | ss-141.98.101.182
-  - 🇳🇱NL | 527ms | @V2raySaman-2
-  - 🌐IT | 528ms | 🇮🇹[www.v2nodes.com] ss-I
-  - 🌐IT | 531ms | 🇮🇹_IT_意大利_IPV4 (2)
-  - 🇳🇱NL | 533ms | @FarazV2ray-11
-  - '🇳🇱NL | 534ms | 🇳🇱237644 | ⚡️Telegram = '
-  - 🇳🇱NL | 539ms | @FarazV2ray-7
-  - 🌐IT | 543ms | 🇮🇹_IT_意大利_IPV4 (6)
-  - 🌐IT | 545ms | 🇮🇹_IT_意大利_IPV4 (3)
-  - 🇳🇱NL | 545ms | @FarazV2ray-15
-  - 🇳🇱NL | 547ms | 🇬🇧GB-82.38.31.48-0258
-  - 🇰🇷KR | 548ms | 澳大利亚 020
-  - 🇺🇸US | 549ms | 美国 300
-  - 🇬🇧GB | 550ms | 🇦🇹[www.v2nodes.com] ss-A
-  - 🇳🇱NL | 551ms | @FarazV2ray-2
-  - 🇳🇱NL | 551ms | @FarazV2ray-12
-  - 🌐ES | 560ms | 🇪🇸ES-5.188.181.201-0307
-  - 🇺🇸US | 572ms | 美国 292
-  - 🇩🇪DE | 573ms | 德国 023
-  - 🇳🇱NL | 583ms | @vasl_bashim-3
-  - 🇳🇱NL | 588ms | @KAFING_2-5
-  - 🇸🇬SG | 588ms | ss-149.88.106.73
-  - 🌐?? | 590ms | @vpnbaz
-  - 🇸🇬SG | 592ms | 🇸🇬[www.v2nodes.com] ss-S
-  - 🇳🇱NL | 604ms | @OutlineReleasedKey-4
-  - 🌐LT | 607ms | ⚡03 | ⚡Telegram =
-  - 🇳🇱NL | 612ms | @FarazV2ray-6
-  - 🌐ES | 627ms | 🇪🇸ES-5.188.181.201-0294
-  - 🇩🇪DE | 628ms | @EXPRESSVPN_420-New³
-  - 🇬🇧GB | 629ms | @OutlineReleasedKey
-  - 🇩🇪DE | 633ms | 🇩🇪 Join+Telegram:@Farah_
-  - 🇩🇪DE | 633ms | @ConfigV2RayNG
-  - 🇬🇧GB | 645ms | 🇬🇧GB-146.70.61.37-0253
-  - 🇩🇪DE | 648ms | 🇩🇪All¹ | @BigSmoke_Confi
-  - 🇫🇷FR | 651ms | @NOFILTERING2
-  - 🇳🇱NL | 667ms | @FarazV2ray-14
-  - 🇰🇷KR | 676ms | 🇰🇷[www.v2nodes.com] vles
-  - 🌐LV | 694ms | ⚡02 | ⚡Telegram = t.me
-  - 🇺🇸US | 701ms | 美国 009
-  - 🇫🇷FR | 735ms | ᴛᴇʟᴇɢʀᴀᴍ ɪᴅ = @ꜰxxɴᴇᴛ👑-2
-  - '🌐?? | 743ms | @OutlineReleasedKey #6'
-  - '🌐AE | 771ms | @OutlineReleasedKey #3'
-  - 🌐?? | 798ms | 🛜15@oneclickvpnkeys
-  - 🇳🇱NL | 808ms | @meliproxyy-14
-  - 🌐?? | 815ms | @v2ray_phoenix-4
-  - 🌐ES | 816ms | 🇪🇸ES-5.188.181.201-0295
-  - 🇺🇸US | 816ms | @ConfigV2RayNG-5
-  - 🇺🇸US | 826ms | >>@freeland8::US
-  - 🇩🇪DE | 870ms | 德国 048
-  - 🇩🇪DE | 871ms | YFZ 565 @Outline_Vpn
-  - 🌐?? | 879ms | 🇫🇷 法国 | FRA
-  - 🌐?? | 889ms | MTMVPN-151
-  - 🌐?? | 943ms | 🇺🇸 1127 | Join➡️@ConfigV
-  - 🇳🇱NL | 945ms | @proxy_online_net-2
-  - 🇭🇰HK | 974ms | @ConfigV2RayNG-3
-  - 🌐SE | 997ms | 瑞士 002
-  - 🇯🇵JP | 1005ms | @ConfigV2RayNG-9
-  - 🇷🇺RU | 1020ms | 美国 733
-  - 🇳🇱NL | 1022ms | @V2rayNPVTConfig-6
-  - 🇩🇪DE | 1055ms | 🇩🇪 Frankfurt am Main, HE
-  - '🌐SE | 1090ms | @VPsave #1'
-  - 🇺🇸US | 1136ms | 美国 553
-  - 🇳🇱NL | 1165ms | @FarazV2ray-5
-  - 🌐AE | 1183ms | 荷兰 001
-  - 🇺🇸US | 1190ms | @v2raybaaz ¹
-  - 🌐?? | 1214ms | @VPsave-30
-  - 🇷🇺RU | 1231ms | @VPsave-31
-  - 🇺🇸US | 1332ms | @VPsave-17
-  - 🌐FI | 1376ms | 🇫🇮[www.v2nodes.com] ss-F
-  - 🇩🇪DE | 1446ms | MTMVPN-11-2
-  - 🌐BY | 1459ms | 白俄罗斯 001
-  - 🇮🇳IN | 1527ms | 美国 008
-  - 🌐BY | 1760ms | 🇧🇾[www.v2nodes.com] vles
-  - 🌐?? | 1998ms | ᴛᴇʟᴇɢʀᴀᴍ ɪᴅ = @ꜰxxɴᴇᴛ🍍
-  - 🇯🇵JP | 2121ms | 法国 015
-  - 🇯🇵JP | 2344ms | 🇯🇵[www.v2nodes.com] ss-J
-  - 🌐LT | 2649ms | Tel@MARAMBASHI 🇫🇮
-  - 🇩🇪DE | 2698ms |  ⚜️𝗝𝗼𝗶𝗻 ➠[Telegram:tik7n
-  - 🇳🇱NL | 2825ms | 🟣31@oneclickvpnkeys
-  - 🇯🇵JP | 3088ms | 🇯🇵04 | ⚡Telegram = t.me
-  - 🌐IT | 3562ms | 🇮🇹[www.v2nodes.com] ss-I
-  - 🇯🇵JP | 3833ms | 🌐 @ConfigV2RayNG
+  - 🇩🇪DE | 483ms | @EXPRESSVPN_420-New⁴
+  - 🇩🇪DE | 483ms | @Selinc-3
+  - 🇳🇱NL | 483ms | @FarazV2ray-9
+  - 🇳🇱NL | 483ms | @KAFING_2-9
+  - 🇳🇱NL | 484ms | @FarazV2ray-3
+  - 🇳🇱NL | 485ms | @FarazV2ray-2
+  - 🇳🇱NL | 486ms | @FarazV2ray-8
+  - 🇳🇱NL | 486ms | @FarazV2ray-11
+  - 🇫🇷FR | 488ms | 🇫🇷[www.v2nodes.com] ss-F
+  - 🇳🇱NL | 489ms |  telegram @mtmvpn
+  - 🇩🇪DE | 492ms | @vpnbaz🇩🇪
+  - 🌐?? | 494ms | @ICV2RAY-5
+  - 🇩🇪DE | 498ms | @EXPRESSVPN_420-New³
+  - 🇫🇷FR | 500ms | 🇫🇷[www.v2nodes.com] ss-F
+  - 🌐CH | 502ms | 🇨🇭 Zurich, ZH, Switzerla
+  - 🌐IT | 504ms | 🇮🇹_IT_意大利_IPV4 (6)
+  - 🌐IT | 506ms | 🇮🇹IT_1|1.6MB/s
+  - 🇫🇷FR | 507ms | 🇫🇷[www.v2nodes.com] ss-F
+  - 🌐IT | 509ms | 🇮🇹_IT_意大利_IPV4 (3)
+  - '🇩🇪DE | 517ms | Channel : @Daily_Configs'
+  - 🇩🇪DE | 522ms | @V2ray_confiig-5
+  - 🇩🇪DE | 527ms | @FarazV2ray-4
+  - '🇯🇵JP | 542ms | Channel id: @ConfigV2Ray'
+  - 🌐PL | 553ms | 🇵🇱01 | ⚡Telegram = t.me/
+  - 🌐BG | 556ms | @sora1co-9
+  - '🇬🇧GB | 572ms | 🇬🇧238164 | ⚡️Telegram = '
+  - 🌐LT | 575ms | ⚡03 | ⚡Telegram = t.me%2
+  - '🇭🇰HK | 581ms | 🇭🇰 香港 | HKG #1'
+  - 🇩🇪DE | 583ms | 🇩🇪All¹ | @BigSmoke_Confi
+  - 🌐LT | 584ms | ⚡02 | ⚡Telegram = t.me/e
+  - 🇬🇧GB | 586ms | @V2ray_confiig-15
+  - 🇩🇪DE | 587ms | @V2rayNPVTConfig-9
+  - 🇰🇷KR | 588ms | 韩国 016
+  - 🇩🇪DE | 590ms | @OutlineReleasedKey-5
+  - 🇫🇷FR | 615ms | 🇫🇷FR_23_@Surfboardv2ray
+  - '🇳🇱NL | 623ms | [11378] - Telegram : @V2'
+  - 🇳🇱NL | 624ms | @vasl_bashim-2
+  - 🇩🇪DE | 625ms | @VPsave-24
+  - 🇩🇪DE | 631ms | 🇩🇪All⁴ | @BigSmoke_Confi
+  - 🌐?? | 634ms | 比利时 003
+  - 🌐SE | 644ms | @V2rayNPVTConfig-6
+  - 🇸🇬SG | 646ms | 🇸🇬04 | ⚡Telegram = t.me/
+  - 🌐?? | 652ms | 韩国2|@ripaojiedian
+  - 🌐CH | 653ms | @OutlineReleasedKey-4
+  - 🌐DK | 656ms | @VPsave-27
+  - '🌐?? | 659ms | 𝐂𝐡𝐚𝐧𝐧𝐞𝐥: @AZARBAYJAB1-3'
+  - 🇬🇧GB | 660ms | 🇬🇧GB-146.70.61.37-0310
+  - 🇩🇪DE | 662ms | 🇩🇪[www.v2nodes.com] vles
+  - 🌐MX | 668ms | 🇺🇸 美国 | USA 12
+  - 🇸🇬SG | 669ms | 🟣99@oneclickvpnkeys
+  - 🌐SE | 674ms | @OutlineReleasedKey-2
+  - 🌐IT | 675ms | @ICV2RAY-2
+  - 🇩🇪DE | 678ms | 🇩🇪[www.v2nodes.com] ss-D
+  - 🇰🇷KR | 679ms | 🇰🇷[www.v2nodes.com] vles
+  - '🌐SE | 684ms | Channel : @Daily_Configs'
+  - 🇩🇪DE | 686ms | @ConfigV2RayNG-12
+  - 🌐VN | 695ms | 🇻🇳[www.v2nodes.com] vles
+  - 🌐?? | 700ms | @meliproxyy-3
+  - 🌐AT | 706ms | ZikkOVpnBot | کانفیگ مخص
+  - 🇳🇱NL | 716ms | @v2ray_phoenix-4
+  - 🇩🇪DE | 727ms | 🇩🇪 德国 | DEU 3
+  - 🇺🇸US | 735ms | 🔵@chillguy_vpn-2
+  - 🇺🇸US | 740ms | 🇱🇰[www.v2nodes.com] vles
+  - 🇺🇸US | 751ms | @V2rayNPVTConfig-8
+  - 🌐?? | 752ms | @Nexus_Panell چنل تلگرام
+  - 🇺🇸US | 753ms | @filembad-6
+  - 🌐?? | 772ms | 🇳🇱[www.v2nodes.com] vles
+  - '🇺🇸US | 787ms | 🇱🇰 LK_46 #1'
+  - 🇺🇸US | 787ms | @filembad-5
+  - 🇨🇦CA | 789ms | @filembad
+  - 🌐?? | 793ms | 🟣100@oneclickvpnkeys
+  - 🇳🇱NL | 798ms | @FarazV2ray-7
+  - '🌐?? | 807ms | @OutlineReleasedKey #6'
+  - 🌐BG | 825ms | @OutlineReleasedKey-6
+  - 🇳🇱NL | 835ms | 🇩🇪All⁵ | @BigSmoke_Confi
+  - 🇺🇸US | 850ms | @filembad-4
+  - 🇩🇪DE | 854ms | [🇩🇪]t.me/ConfigsHub
+  - 🌐?? | 856ms | 🇩🇪 Join+Telegram:@Farah_
+  - '🇷🇺RU | 863ms | Channel : @Daily_Configs'
+  - 🌐EE | 869ms | @OutlineReleasedKey-3
+  - 🇩🇪DE | 904ms | 🇬🇧 英国 | GBR 4
+  - '🌐?? | 904ms | Channel : @proxy_kafee'
+  - 🌐?? | 911ms | @V2ray_Alpha🎗️ 3
+  - 🌐?? | 920ms | @meliproxyy-6
+  - 🇬🇧GB | 961ms | @VPsave-10
+  - 🇺🇸US | 966ms | 🇭🇰 香港 | HKG 7
+  - 🌐AE | 998ms | 🇦🇪[www.v2nodes.com] vles
+  - 🇯🇵JP | 1106ms | @ConfigV2RayNG-4
+  - 🇩🇪DE | 1110ms | @Selinc-2
+  - 🌐?? | 1125ms | @ConfigV2RayNG-2
+  - 🌐?? | 1140ms | ᴛᴇʟᴇɢʀᴀᴍ ɪᴅ = @ꜰxxɴᴇᴛ🐳
+  - 🌐?? | 1192ms | @VPsave-17
+  - 🇺🇸US | 1251ms | Tel-@ProxyMtAlpha🐏5
+  - 🌐?? | 1261ms | MTMVPN-148
+  - 🇺🇸US | 1310ms | @ConfigV2RayNG
+  - 🌐?? | 1448ms | 🔵@chillguy_vpn
+  - 🇳🇱NL | 1559ms | @Shh_Proxy-New⁷
+  - 🇩🇪DE | 1574ms | @ConfigV2RayNG-8
+  - 🇺🇸US | 1622ms | ⚡06 | ⚡Telegram = t.me/e
+  - 🌐CH | 1627ms | 🇲🇾 马来西亚 | MYS 3
+  - 🇧🇷BR | 1684ms | @ConfigV2RayNG-14
+  - 🌐AM | 1747ms | 🇬🇧 英国 | GBR
+  - 🇩🇪DE | 1795ms | 🇭🇰 香港 | HKG 5
+  - 🌐?? | 1856ms | 🇩🇪 德国 | DEU
+  - 🇩🇪DE | 1875ms | ss-8.220.83.236
+  - 🇩🇪DE | 1890ms | 🇲🇾 马来西亚 | MYS 2
+  - 🇩🇪DE | 1947ms | 🇺🇸 Join+Telegram:@Farah_
+  - 🌐?? | 2031ms | 📲98@oneclickvpnkeys
+  - 🌐ES | 2054ms | @vpnbaz-2
+  - 🌐?? | 2159ms | 🇺🇸 机场推荐:dafei.de 美国 26_I
+  - '🇯🇵JP | 2224ms | Channel id: @ConfigV2Ray'
+  - 🇺🇸US | 2278ms | @ConfigV2RayNG-10
+  - 🇺🇸US | 2284ms | @Nexus_Panell چنل تلگرام
+  - 🇨🇦CA | 2647ms | 🇨🇦[www.v2nodes.com] ss-C
+  - 🇩🇪DE | 2753ms | 🏳[www.v2nodes.com] ss-
+  - 🇷🇺RU | 2909ms | @outline_ir
+  - 🇺🇸US | 3552ms | @ConfigV2RayNG 🇺🇸
+  - 🇬🇧GB | 3793ms | @vpnbaz
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -1336,135 +1975,191 @@ proxy-groups:
   type: select
   proxies:
   - ♻️ 自动选优
-  - 🇺🇸US | 46ms | 美国 252
-  - 🇺🇸US | 117ms | 美国 398
-  - 🇺🇸US | 121ms | 美国 540
-  - 🇺🇸US | 122ms | @V2rayNPVTConfig-3
-  - 🇺🇸US | 188ms | 🇺🇸 Join+Telegram:@Farah_
-  - 🇺🇸US | 206ms | @ghand_sheken-4
-  - 🇺🇸US | 209ms | 🇺🇸US-149.40.57.138-0225
-  - 🇺🇸US | 213ms | @AZARBAYJAB1-5
-  - '🇺🇸US | 213ms | @appsooner کانال تلگرام '
-  - 🇺🇸US | 216ms | 🇺🇸US-38.121.43.225-0203
-  - 🇺🇸US | 217ms | 🇺🇸US-38.121.43.231-0210
-  - 🇺🇸US | 217ms | United States
-  - 🇺🇸US | 217ms | 🇺🇸US-172.111.36.123-0204
-  - 🇺🇸US | 218ms | 🇺🇸US-38.22.17.219-0220
-  - 🇺🇸US | 253ms | @Shh_Proxy-New¹⁰
-  - 🇺🇸US | 256ms | @FarazV2ray-8
-  - 🇺🇸US | 259ms | 🇺🇸US-193.151.160.18-0166
-  - '🇺🇸US | 283ms | 🇺🇸 | تلگرام: @IRJetConfi'
-  - 🇺🇸US | 283ms | @proxy_online_net
-  - 🇺🇸US | 289ms | 美国 396
-  - 🇺🇸US | 300ms | 🇺🇸 Join+Telegram:@Farah_
-  - 🇺🇸US | 303ms | 🇺🇸[www.v2nodes.com] ss-U
-  - 🇺🇸US | 304ms | 美国 397
-  - 🇺🇸US | 311ms | @B2Hub
-  - 🇺🇸US | 312ms | 美国 387
-  - '🇺🇸US | 333ms | Telegram 👉🏼 @planB_net  '
-  - '🇺🇸US | 336ms | Channel : @Daily_Configs'
-  - 🇨🇦CA | 341ms | 🇨🇦[www.v2nodes.com] ss-C
-  - 🇺🇸US | 388ms | 美国 391
-  - 🇺🇸US | 399ms | 🇺🇸 Join+Telegram:@Farah_
-  - 🇺🇸US | 399ms | 美国 393
-  - 🌐?? | 400ms | @ConfigV2RayNG 🇯🇵
-  - 🇺🇸US | 404ms | @VPsave-25
-  - 🇺🇸US | 414ms | 🇺🇸 Join+Telegram:@Farah_
-  - 🇩🇪DE | 437ms | @Shh_Proxy-New⁶
-  - 🇩🇪DE | 438ms | @v2ray_configs_pools > ک
-  - 🇩🇪DE | 440ms | @v2raybaaz
-  - 🇳🇱NL | 470ms | @hex_proxy ⁵-2
-  - 🇬🇧GB | 471ms | 🇬🇧[www.v2nodes.com] ss-G
-  - 🇫🇷FR | 476ms | 🇫🇷[www.v2nodes.com] ss-F
-  - 🇳🇱NL | 477ms | @sora1co-11
+  - '🇺🇸US | 58ms | Channel : @Daily_Configs'
+  - 🌐?? | 93ms | 🔵@chillguy_vpn-3
+  - '🇺🇸US | 97ms | ✅  @vistav2ray کانال ما '
+  - 🇺🇸US | 98ms | 🇺🇸US-169.197.142.68-0170
+  - 🇺🇸US | 104ms | 🇺🇸[www.v2nodes.com] ss-U
+  - 🇺🇸US | 141ms | [🇺🇸]t.me/ConfigsHub
+  - 🇺🇸US | 141ms | 美国 223
+  - 🌐?? | 160ms | ✅94@oneclickvpnkeys
+  - 🇺🇸US | 167ms | 🇺🇸 Join+Telegram:@Farah_
+  - 🇺🇸US | 187ms | 🇺🇸US-38.121.43.231-0175
+  - '🇺🇸US | 188ms | 🇺🇸238172 | ⚡️Telegram = '
+  - 🇺🇸US | 188ms | 🇺🇸US-38.121.43.225-0168
+  - '🇺🇸US | 199ms | 🇺🇸 | تلگرام: @IRJetConfi'
+  - 🇺🇸US | 207ms | 🇺🇸[www.v2nodes.com] ss-U
+  - 🇨🇦CA | 228ms | 🇨🇦[www.v2nodes.com] ss-C
+  - 🇺🇸US | 232ms | 🇺🇸[www.v2nodes.com] ss-U
+  - 🇺🇸US | 233ms | 🇺🇸US-193.151.160.18-0167
+  - 🇺🇸US | 234ms | @V2rayNGVPN > کانفیگ رای
+  - 🇺🇸US | 237ms | 🇺🇸 美国 | USA 7
+  - 🇺🇸US | 237ms | 🌟 @MTproxy22_v2ray
+  - 🇺🇸US | 237ms | 🇺🇸US-149.40.57.138-0182
+  - 🇺🇸US | 245ms | @fastkanfig | سرور 8
+  - 🇺🇸US | 249ms | 🇺🇸 Join+Telegram:@Farah_
+  - 🇺🇸US | 252ms | 🇺🇸 Join+Telegram:@Farah_
+  - 🇺🇸US | 252ms | 🇺🇸US_8_@Surfboardv2ray
+  - 🇺🇸US | 264ms | @V2rayNPVTConfig-4
+  - 🇺🇸US | 267ms | 🇺🇸 Join+Telegram:@Farah_
+  - 🇺🇸US | 285ms | 🇺🇸US-84.20.27.183-0165
+  - 🇺🇸US | 288ms | @Nexus_Panell چنل تلگرام
+  - 🇺🇸US | 292ms | Tel@MARAMBASHI 🇧🇷
+  - 🇺🇸US | 293ms | @proxy_online_net-3
+  - 🇺🇸US | 301ms | @Nexus_Panell چنل تلگرام
+  - 🇯🇵JP | 306ms | 🇯🇵01 | ⚡Telegram = t.me/
+  - '🇯🇵JP | 308ms | Channel id: @ConfigV2Ray'
+  - 🇯🇵JP | 309ms | @ConfigV2RayNG 🇯🇵-4
+  - 🇯🇵JP | 311ms | @ConfigV2RayNG 🇯🇵
+  - 🇯🇵JP | 311ms | 🇯🇵07 | ⚡Telegram = t.me/
+  - 🇯🇵JP | 312ms | 🌐 @ConfigV2RayNG
+  - 🇯🇵JP | 312ms | @ConfigV2RayNG 🇯🇵-5
+  - 🇯🇵JP | 313ms | @ConfigV2RayNG 🇯🇵-3
+  - 🇺🇸US | 313ms | 🇺🇸US_10_@Surfboardv2ray
+  - 🇯🇵JP | 315ms | @ConfigV2RayNG 🇯🇵-2
+  - 🇺🇸US | 318ms | @VPsave-15
+  - 🇯🇵JP | 318ms | @V2ray_Alpha🐆 5
+  - 🇯🇵JP | 320ms | @vasl_bashim
+  - 🇺🇸US | 324ms | @FarazV2ray-6
+  - '🇺🇸US | 355ms | Telegram 👉🏼 @planB_net  '
+  - 🇺🇸US | 399ms | تو کانال نتورلد نباشید ق
+  - 🇺🇸US | 420ms | 🇩🇪𝙏𝙚𝙡𝙚𝙜𝙧𝙖𝙢⫸@𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨
+  - 🇳🇱NL | 436ms | 🇳🇱[www.v2nodes.com] ss-N
+  - 🇳🇱NL | 446ms | 🇳🇱NL-109.201.152.181-019
+  - 🇫🇷FR | 448ms | 7
+  - 🇳🇱NL | 453ms | @FarazV2ray-10
+  - 🇳🇱NL | 457ms | 🇬🇧GB-82.38.31.210-0206
+  - 🇬🇧GB | 459ms | ss-141.98.101.179
+  - 🇳🇱NL | 465ms | @SylphNet | 2026-06-27 0
+  - 🇳🇱NL | 468ms | @FarazV2ray
+  - 🌐ES | 471ms | 🇪🇸ES-5.188.181.201-0317
+  - 🇳🇱NL | 473ms | @proxy_online_net-2
+  - 🇳🇱NL | 475ms | V2rayng_Fast
+  - 🇳🇱NL | 475ms | 🇬🇧GB-82.38.31.184-0205
+  - 🇳🇱NL | 479ms | 英国 024
+  - 🌐ES | 479ms | 🇪🇸ES-5.188.181.201-5255
+  - 🇩🇪DE | 480ms | @ICV2RAY-3
+  - 🌐ES | 481ms | 🇪🇸ES-5.188.181.201-0290
+  - '🇩🇪DE | 482ms | @FarazV2ray '
   - 🇳🇱NL | 482ms | @AZARBAYJB1🧐 1
-  - '🇯🇵JP | 483ms | 🇯🇵237067 | ⚡️Telegram = '
-  - 🇫🇷FR | 485ms | 🇫🇷[www.v2nodes.com] ss-F
-  - 🇫🇷FR | 487ms | 🇫🇷[www.v2nodes.com] ss-F
-  - 🇳🇱NL | 514ms | @FarazV2ray-13
-  - 🌐CH | 515ms | 🇨🇭 Zurich, ZH, Switzerla
-  - 🇬🇧GB | 523ms | ss-141.98.101.182
-  - 🇳🇱NL | 527ms | @V2raySaman-2
-  - 🌐IT | 528ms | 🇮🇹[www.v2nodes.com] ss-I
-  - 🌐IT | 531ms | 🇮🇹_IT_意大利_IPV4 (2)
-  - 🇳🇱NL | 533ms | @FarazV2ray-11
-  - '🇳🇱NL | 534ms | 🇳🇱237644 | ⚡️Telegram = '
-  - 🇳🇱NL | 539ms | @FarazV2ray-7
-  - 🌐IT | 543ms | 🇮🇹_IT_意大利_IPV4 (6)
-  - 🌐IT | 545ms | 🇮🇹_IT_意大利_IPV4 (3)
-  - 🇳🇱NL | 545ms | @FarazV2ray-15
-  - 🇳🇱NL | 547ms | 🇬🇧GB-82.38.31.48-0258
-  - 🇰🇷KR | 548ms | 澳大利亚 020
-  - 🇺🇸US | 549ms | 美国 300
-  - 🇬🇧GB | 550ms | 🇦🇹[www.v2nodes.com] ss-A
-  - 🇳🇱NL | 551ms | @FarazV2ray-2
-  - 🇳🇱NL | 551ms | @FarazV2ray-12
-  - 🌐ES | 560ms | 🇪🇸ES-5.188.181.201-0307
-  - 🇺🇸US | 572ms | 美国 292
-  - 🇩🇪DE | 573ms | 德国 023
-  - 🇳🇱NL | 583ms | @vasl_bashim-3
-  - 🇳🇱NL | 588ms | @KAFING_2-5
-  - 🇸🇬SG | 588ms | ss-149.88.106.73
-  - 🌐?? | 590ms | @vpnbaz
-  - 🇸🇬SG | 592ms | 🇸🇬[www.v2nodes.com] ss-S
-  - 🇳🇱NL | 604ms | @OutlineReleasedKey-4
-  - 🌐LT | 607ms | ⚡03 | ⚡Telegram =
-  - 🇳🇱NL | 612ms | @FarazV2ray-6
-  - 🌐ES | 627ms | 🇪🇸ES-5.188.181.201-0294
-  - 🇩🇪DE | 628ms | @EXPRESSVPN_420-New³
-  - 🇬🇧GB | 629ms | @OutlineReleasedKey
-  - 🇩🇪DE | 633ms | 🇩🇪 Join+Telegram:@Farah_
-  - 🇩🇪DE | 633ms | @ConfigV2RayNG
-  - 🇬🇧GB | 645ms | 🇬🇧GB-146.70.61.37-0253
-  - 🇩🇪DE | 648ms | 🇩🇪All¹ | @BigSmoke_Confi
-  - 🇫🇷FR | 651ms | @NOFILTERING2
-  - 🇳🇱NL | 667ms | @FarazV2ray-14
-  - 🇰🇷KR | 676ms | 🇰🇷[www.v2nodes.com] vles
-  - 🌐LV | 694ms | ⚡02 | ⚡Telegram = t.me
-  - 🇺🇸US | 701ms | 美国 009
-  - 🇫🇷FR | 735ms | ᴛᴇʟᴇɢʀᴀᴍ ɪᴅ = @ꜰxxɴᴇᴛ👑-2
-  - '🌐?? | 743ms | @OutlineReleasedKey #6'
-  - '🌐AE | 771ms | @OutlineReleasedKey #3'
-  - 🌐?? | 798ms | 🛜15@oneclickvpnkeys
-  - 🇳🇱NL | 808ms | @meliproxyy-14
-  - 🌐?? | 815ms | @v2ray_phoenix-4
-  - 🌐ES | 816ms | 🇪🇸ES-5.188.181.201-0295
-  - 🇺🇸US | 816ms | @ConfigV2RayNG-5
-  - 🇺🇸US | 826ms | >>@freeland8::US
-  - 🇩🇪DE | 870ms | 德国 048
-  - 🇩🇪DE | 871ms | YFZ 565 @Outline_Vpn
-  - 🌐?? | 879ms | 🇫🇷 法国 | FRA
-  - 🌐?? | 889ms | MTMVPN-151
-  - 🌐?? | 943ms | 🇺🇸 1127 | Join➡️@ConfigV
-  - 🇳🇱NL | 945ms | @proxy_online_net-2
-  - 🇭🇰HK | 974ms | @ConfigV2RayNG-3
-  - 🌐SE | 997ms | 瑞士 002
-  - 🇯🇵JP | 1005ms | @ConfigV2RayNG-9
-  - 🇷🇺RU | 1020ms | 美国 733
-  - 🇳🇱NL | 1022ms | @V2rayNPVTConfig-6
-  - 🇩🇪DE | 1055ms | 🇩🇪 Frankfurt am Main, HE
-  - '🌐SE | 1090ms | @VPsave #1'
-  - 🇺🇸US | 1136ms | 美国 553
-  - 🇳🇱NL | 1165ms | @FarazV2ray-5
-  - 🌐AE | 1183ms | 荷兰 001
-  - 🇺🇸US | 1190ms | @v2raybaaz ¹
-  - 🌐?? | 1214ms | @VPsave-30
-  - 🇷🇺RU | 1231ms | @VPsave-31
-  - 🇺🇸US | 1332ms | @VPsave-17
-  - 🌐FI | 1376ms | 🇫🇮[www.v2nodes.com] ss-F
-  - 🇩🇪DE | 1446ms | MTMVPN-11-2
-  - 🌐BY | 1459ms | 白俄罗斯 001
-  - 🇮🇳IN | 1527ms | 美国 008
-  - 🌐BY | 1760ms | 🇧🇾[www.v2nodes.com] vles
-  - 🌐?? | 1998ms | ᴛᴇʟᴇɢʀᴀᴍ ɪᴅ = @ꜰxxɴᴇᴛ🍍
-  - 🇯🇵JP | 2121ms | 法国 015
-  - 🇯🇵JP | 2344ms | 🇯🇵[www.v2nodes.com] ss-J
-  - 🌐LT | 2649ms | Tel@MARAMBASHI 🇫🇮
-  - 🇩🇪DE | 2698ms |  ⚜️𝗝𝗼𝗶𝗻 ➠[Telegram:tik7n
-  - 🇳🇱NL | 2825ms | 🟣31@oneclickvpnkeys
-  - 🇯🇵JP | 3088ms | 🇯🇵04 | ⚡Telegram = t.me
-  - 🌐IT | 3562ms | 🇮🇹[www.v2nodes.com] ss-I
-  - 🇯🇵JP | 3833ms | 🌐 @ConfigV2RayNG
+  - 🇩🇪DE | 483ms | @EXPRESSVPN_420-New⁴
+  - 🇩🇪DE | 483ms | @Selinc-3
+  - 🇳🇱NL | 483ms | @FarazV2ray-9
+  - 🇳🇱NL | 483ms | @KAFING_2-9
+  - 🇳🇱NL | 484ms | @FarazV2ray-3
+  - 🇳🇱NL | 485ms | @FarazV2ray-2
+  - 🇳🇱NL | 486ms | @FarazV2ray-8
+  - 🇳🇱NL | 486ms | @FarazV2ray-11
+  - 🇫🇷FR | 488ms | 🇫🇷[www.v2nodes.com] ss-F
+  - 🇳🇱NL | 489ms |  telegram @mtmvpn
+  - 🇩🇪DE | 492ms | @vpnbaz🇩🇪
+  - 🌐?? | 494ms | @ICV2RAY-5
+  - 🇩🇪DE | 498ms | @EXPRESSVPN_420-New³
+  - 🇫🇷FR | 500ms | 🇫🇷[www.v2nodes.com] ss-F
+  - 🌐CH | 502ms | 🇨🇭 Zurich, ZH, Switzerla
+  - 🌐IT | 504ms | 🇮🇹_IT_意大利_IPV4 (6)
+  - 🌐IT | 506ms | 🇮🇹IT_1|1.6MB/s
+  - 🇫🇷FR | 507ms | 🇫🇷[www.v2nodes.com] ss-F
+  - 🌐IT | 509ms | 🇮🇹_IT_意大利_IPV4 (3)
+  - '🇩🇪DE | 517ms | Channel : @Daily_Configs'
+  - 🇩🇪DE | 522ms | @V2ray_confiig-5
+  - 🇩🇪DE | 527ms | @FarazV2ray-4
+  - '🇯🇵JP | 542ms | Channel id: @ConfigV2Ray'
+  - 🌐PL | 553ms | 🇵🇱01 | ⚡Telegram = t.me/
+  - 🌐BG | 556ms | @sora1co-9
+  - '🇬🇧GB | 572ms | 🇬🇧238164 | ⚡️Telegram = '
+  - 🌐LT | 575ms | ⚡03 | ⚡Telegram = t.me%2
+  - '🇭🇰HK | 581ms | 🇭🇰 香港 | HKG #1'
+  - 🇩🇪DE | 583ms | 🇩🇪All¹ | @BigSmoke_Confi
+  - 🌐LT | 584ms | ⚡02 | ⚡Telegram = t.me/e
+  - 🇬🇧GB | 586ms | @V2ray_confiig-15
+  - 🇩🇪DE | 587ms | @V2rayNPVTConfig-9
+  - 🇰🇷KR | 588ms | 韩国 016
+  - 🇩🇪DE | 590ms | @OutlineReleasedKey-5
+  - 🇫🇷FR | 615ms | 🇫🇷FR_23_@Surfboardv2ray
+  - '🇳🇱NL | 623ms | [11378] - Telegram : @V2'
+  - 🇳🇱NL | 624ms | @vasl_bashim-2
+  - 🇩🇪DE | 625ms | @VPsave-24
+  - 🇩🇪DE | 631ms | 🇩🇪All⁴ | @BigSmoke_Confi
+  - 🌐?? | 634ms | 比利时 003
+  - 🌐SE | 644ms | @V2rayNPVTConfig-6
+  - 🇸🇬SG | 646ms | 🇸🇬04 | ⚡Telegram = t.me/
+  - 🌐?? | 652ms | 韩国2|@ripaojiedian
+  - 🌐CH | 653ms | @OutlineReleasedKey-4
+  - 🌐DK | 656ms | @VPsave-27
+  - '🌐?? | 659ms | 𝐂𝐡𝐚𝐧𝐧𝐞𝐥: @AZARBAYJAB1-3'
+  - 🇬🇧GB | 660ms | 🇬🇧GB-146.70.61.37-0310
+  - 🇩🇪DE | 662ms | 🇩🇪[www.v2nodes.com] vles
+  - 🌐MX | 668ms | 🇺🇸 美国 | USA 12
+  - 🇸🇬SG | 669ms | 🟣99@oneclickvpnkeys
+  - 🌐SE | 674ms | @OutlineReleasedKey-2
+  - 🌐IT | 675ms | @ICV2RAY-2
+  - 🇩🇪DE | 678ms | 🇩🇪[www.v2nodes.com] ss-D
+  - 🇰🇷KR | 679ms | 🇰🇷[www.v2nodes.com] vles
+  - '🌐SE | 684ms | Channel : @Daily_Configs'
+  - 🇩🇪DE | 686ms | @ConfigV2RayNG-12
+  - 🌐VN | 695ms | 🇻🇳[www.v2nodes.com] vles
+  - 🌐?? | 700ms | @meliproxyy-3
+  - 🌐AT | 706ms | ZikkOVpnBot | کانفیگ مخص
+  - 🇳🇱NL | 716ms | @v2ray_phoenix-4
+  - 🇩🇪DE | 727ms | 🇩🇪 德国 | DEU 3
+  - 🇺🇸US | 735ms | 🔵@chillguy_vpn-2
+  - 🇺🇸US | 740ms | 🇱🇰[www.v2nodes.com] vles
+  - 🇺🇸US | 751ms | @V2rayNPVTConfig-8
+  - 🌐?? | 752ms | @Nexus_Panell چنل تلگرام
+  - 🇺🇸US | 753ms | @filembad-6
+  - 🌐?? | 772ms | 🇳🇱[www.v2nodes.com] vles
+  - '🇺🇸US | 787ms | 🇱🇰 LK_46 #1'
+  - 🇺🇸US | 787ms | @filembad-5
+  - 🇨🇦CA | 789ms | @filembad
+  - 🌐?? | 793ms | 🟣100@oneclickvpnkeys
+  - 🇳🇱NL | 798ms | @FarazV2ray-7
+  - '🌐?? | 807ms | @OutlineReleasedKey #6'
+  - 🌐BG | 825ms | @OutlineReleasedKey-6
+  - 🇳🇱NL | 835ms | 🇩🇪All⁵ | @BigSmoke_Confi
+  - 🇺🇸US | 850ms | @filembad-4
+  - 🇩🇪DE | 854ms | [🇩🇪]t.me/ConfigsHub
+  - 🌐?? | 856ms | 🇩🇪 Join+Telegram:@Farah_
+  - '🇷🇺RU | 863ms | Channel : @Daily_Configs'
+  - 🌐EE | 869ms | @OutlineReleasedKey-3
+  - 🇩🇪DE | 904ms | 🇬🇧 英国 | GBR 4
+  - '🌐?? | 904ms | Channel : @proxy_kafee'
+  - 🌐?? | 911ms | @V2ray_Alpha🎗️ 3
+  - 🌐?? | 920ms | @meliproxyy-6
+  - 🇬🇧GB | 961ms | @VPsave-10
+  - 🇺🇸US | 966ms | 🇭🇰 香港 | HKG 7
+  - 🌐AE | 998ms | 🇦🇪[www.v2nodes.com] vles
+  - 🇯🇵JP | 1106ms | @ConfigV2RayNG-4
+  - 🇩🇪DE | 1110ms | @Selinc-2
+  - 🌐?? | 1125ms | @ConfigV2RayNG-2
+  - 🌐?? | 1140ms | ᴛᴇʟᴇɢʀᴀᴍ ɪᴅ = @ꜰxxɴᴇᴛ🐳
+  - 🌐?? | 1192ms | @VPsave-17
+  - 🇺🇸US | 1251ms | Tel-@ProxyMtAlpha🐏5
+  - 🌐?? | 1261ms | MTMVPN-148
+  - 🇺🇸US | 1310ms | @ConfigV2RayNG
+  - 🌐?? | 1448ms | 🔵@chillguy_vpn
+  - 🇳🇱NL | 1559ms | @Shh_Proxy-New⁷
+  - 🇩🇪DE | 1574ms | @ConfigV2RayNG-8
+  - 🇺🇸US | 1622ms | ⚡06 | ⚡Telegram = t.me/e
+  - 🌐CH | 1627ms | 🇲🇾 马来西亚 | MYS 3
+  - 🇧🇷BR | 1684ms | @ConfigV2RayNG-14
+  - 🌐AM | 1747ms | 🇬🇧 英国 | GBR
+  - 🇩🇪DE | 1795ms | 🇭🇰 香港 | HKG 5
+  - 🌐?? | 1856ms | 🇩🇪 德国 | DEU
+  - 🇩🇪DE | 1875ms | ss-8.220.83.236
+  - 🇩🇪DE | 1890ms | 🇲🇾 马来西亚 | MYS 2
+  - 🇩🇪DE | 1947ms | 🇺🇸 Join+Telegram:@Farah_
+  - 🌐?? | 2031ms | 📲98@oneclickvpnkeys
+  - 🌐ES | 2054ms | @vpnbaz-2
+  - 🌐?? | 2159ms | 🇺🇸 机场推荐:dafei.de 美国 26_I
+  - '🇯🇵JP | 2224ms | Channel id: @ConfigV2Ray'
+  - 🇺🇸US | 2278ms | @ConfigV2RayNG-10
+  - 🇺🇸US | 2284ms | @Nexus_Panell چنل تلگرام
+  - 🇨🇦CA | 2647ms | 🇨🇦[www.v2nodes.com] ss-C
+  - 🇩🇪DE | 2753ms | 🏳[www.v2nodes.com] ss-
+  - 🇷🇺RU | 2909ms | @outline_ir
+  - 🇺🇸US | 3552ms | @ConfigV2RayNG 🇺🇸
+  - 🇬🇧GB | 3793ms | @vpnbaz
 - name: 🔯 故障转移
   type: fallback
   proxies: *id001
